@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vania Zafira — Portofolio</title>
+<meta name="claude:search" content="Personal portfolio website of a marine science and technology graduate: profile, key figures, education, skills with logos, work and research experience, thesis, teaching assistantships, projects (a habit tracker app and maps), underwater robotics competitions, organizations, certificates, and contact. Night-beach palette of navy, purple, mauve, dusty pink, aqua, and teal with colorful tiles and tags. Like an online CV or personal website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--navy:#1a2656;--purple:#665a88;--mauve:#9e6987;--pink:#dcaaa8;--aqua:#80d5ca;--teal:#308196;
+--bg:#fff;--ink:#1a2656;--soft:#4d5675;--line:#e3e5ef;--aq-t:#e8f7f5;--li-t:#efecf5;--pk-t:#f9eeed}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Outfit,Inter,sans-serif;line-height:1.15;margin:0;font-weight:600;color:var(--navy)}
+h2{font-size:clamp(28px,3.4vw,38px);margin-bottom:8px}
+.lede{color:var(--soft);margin:0 0 24px;max-width:75ch}
+h2::after{content:"";display:block;width:64px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--teal),var(--aqua),var(--pink),var(--mauve));margin-top:10px}
+a{color:var(--teal)}
+img{display:block;max-width:100%}
+.wrap{max-width:1320px;margin:0 auto;padding:0 20px}
+section{padding:52px 0}
+.k1{background:var(--aqua);color:var(--navy)}.k2{background:var(--teal);color:#fff}.k3{background:var(--purple);color:#fff}.k4{background:var(--mauve);color:#fff}.k5{background:var(--pink);color:var(--navy)}.k6{background:var(--navy);color:#fff}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;background:rgb(26 38 86/.94);backdrop-filter:blur(10px)}
+nav .wrap{display:flex;align-items:center;gap:20px;height:62px}
+.logo{font:600 20px Outfit,sans-serif;color:#fff;text-decoration:none;flex:none}
+.logo b{color:var(--aqua)}
+.links{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+.links a{flex:none;color:#d7dbef;text-decoration:none;font-size:15px;font-weight:500;padding:9px 11px;border-radius:99px}
+.links a:hover{color:var(--navy);background:var(--aqua)}
+@media(max-width:760px){nav .wrap{height:auto;flex-wrap:wrap;gap:0;padding-top:10px}.links{margin:0 -12px;width:calc(100% + 24px);padding-bottom:4px}}
+</style>
+<nav><div class="wrap">
+  <a class="logo" href="#top">Vania Zafira<b>.</b></a>
+  <div class="links">
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#research">Research &amp; Teaching</a><a href="#projects">Projects</a><a href="#competitions">Competitions</a><a href="#organizations">Organizations</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a>
+  </div>
+</div></nav>
+
+<style>
+.hero{background:radial-gradient(circle at 85% 20%,rgb(128 213 202/.28),transparent 45%),linear-gradient(135deg,var(--navy) 0%,#2d3170 45%,var(--purple) 100%);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px;align-items:end;padding-top:40px}
+.hero .txt{align-self:center;padding-bottom:36px}
+.hero h1{font-size:clamp(44px,6vw,72px);font-weight:700;line-height:1.02;color:#fff}
+.deg{font-size:clamp(17px,1.9vw,21px);color:var(--aqua);margin:12px 0 14px;font-weight:500}
+.hero p{color:#dfe2f2;margin:0 0 20px;max-width:62ch;font-size:16.5px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.chip{border-radius:99px;padding:6px 14px;font-size:14.5px;font-weight:600}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:99px;font-weight:600;text-decoration:none;font-size:15.5px}
+.btn.p{background:var(--aqua);color:var(--navy)}
+.btn.s{border:1.5px solid var(--pink);color:#fff}
+.portrait{position:relative;justify-self:center;width:min(100%,400px);aspect-ratio:4/5}
+.portrait::before{content:"";position:absolute;left:6%;right:6%;bottom:0;top:12%;border-radius:200px 200px 0 0;background:linear-gradient(180deg,var(--pink),var(--mauve))}
+.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:bottom}
+.stats{background:rgb(255 255 255/.08);border-top:1px solid rgb(255 255 255/.14)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;padding-block:18px}
+.stats div{padding:4px 18px;border-left:3px solid var(--c)}
+.stats b{display:block;font:700 clamp(24px,3vw,34px)/1.1 Outfit,sans-serif;color:var(--c)}
+.stats span{font-size:14px;color:#dfe2f2}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:8px;padding-top:22px}.hero .txt{padding:6px 0 22px}.hero h1{font-size:clamp(30px,7.6vw,44px)}.deg{font-size:15px;margin:8px 0 10px}.hero p{display:none}.chips{gap:6px;margin-bottom:16px}.chip{font-size:12.5px;padding:5px 10px}.btn{min-height:42px;padding:0 15px;font-size:14px}.portrait{width:100%;aspect-ratio:3/4.4;margin-right:-8px}.portrait img{transform:scale(1.32);transform-origin:50% 100%}.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 0}}
+</style>
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="txt">
+      <h1>Vania Zafira, S.Kel.</h1>
+      <div class="deg">B.Sc. in Marine Science and Technology, IPB University</div>
+      <p>Marine science graduate experienced in multibeam echosounder surveys, seabed sediment analysis, marine data processing with Python, and community-based coastal conservation.</p>
+      <div class="chips"><span class="chip k1">Hydroacoustics</span><span class="chip k5">Marine Technology</span><span class="chip k2">Python Programming</span><span class="chip k4">AutoCAD Design</span></div>
+      <div class="btns">
+        <a class="btn p" href="#contact">Contact Me</a>
+        <a class="btn s" href="https://www.linkedin.com/in/vaniazafira/">LinkedIn</a>
+      </div>
+    </div>
+    <div class="portrait"><img src="img/hero.png" alt="Vania Zafira in an IPB University jacket"></div>
+  </div>
+  <div class="stats"><div class="wrap">
+    <div style="--c:var(--aqua)"><b>3.60</b><span>GPA out of 4.00, IPB University</span></div>
+    <div style="--c:var(--pink)"><b>2 finals</b><span>International &amp; national underwater robotics</span></div>
+    <div style="--c:#b9b0d8"><b>3</b><span>Teaching assistant roles</span></div>
+    <div style="--c:var(--aqua)"><b>2,500</b><span>Mangrove seedlings planted</span></div>
+  </div></div>
+</header>
+
+<style>
+.about .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:44px;align-items:start}
+.about p{color:var(--soft);font-size:17px;margin:0 0 14px;max-width:64ch}
+.about p b{color:var(--navy);font-weight:600}
+.soft{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.soft span{border-radius:10px;padding:6px 12px;font-size:14.5px;font-weight:600}
+.edu{display:grid;gap:12px}
+.edu div{background:#fff;border:1px solid var(--line);border-left:5px solid var(--c);border-radius:16px;padding:16px 20px;display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:2px 16px;align-items:center}
+.edu img{grid-row:span 2;width:56px;height:56px;object-fit:contain}
+.edu h3{font-size:19px}
+.edu .yr{color:var(--teal);font-weight:600;font-size:14.5px;white-space:nowrap;text-align:right}
+.edu .sub{color:var(--soft);font-size:15px}
+.edu .gpa{font:700 22px Outfit,sans-serif;color:var(--purple);text-align:right}
+.edu .gpa small{font-size:12px;color:var(--soft)}
+@media(max-width:820px){.about .wrap{grid-template-columns:1fr;gap:20px}.edu div{grid-template-columns:44px minmax(0,1fr) auto;padding:14px}.edu img{width:44px;height:44px}}
+</style>
+<section class="about" id="about"><div class="wrap">
+  <div>
+    <h2>About Me</h2>
+    <p style="margin-top:20px">Marine Science and Technology graduate from IPB University (GPA 3.60/4.00) with a strong interest in <b>hydroacoustics</b>, <b>oceanography</b>, <b>software development</b>, and <b>building construction design using AutoCAD</b>.</p>
+    <p>Experienced in <b>marine field surveys</b>, <b>multibeam echosounder (MBES) data processing</b>, <b>environmental data analysis</b>, and <b>community-based conservation</b>. My thesis mapped seabed sediments around Nias Island by combining MBES backscatter with laboratory grain-size data.</p>
+    <div class="soft"><span class="k1">Communication</span><span class="k5">Adaptability</span><span class="k3">Problem solving</span><span class="k2">Time management</span><span class="k4">Team leadership</span></div>
+  </div>
+  <div>
+    <h2>Education</h2>
+    <div class="edu" style="margin-top:20px">
+      <div style="--c:var(--teal)"><img src="img/logo/ipb.png" alt="IPB University logo"><h3>IPB University</h3><span class="yr">2022 – 2026</span><span class="sub">B.Sc. in Marine Science and Technology</span><span class="gpa">3.60 <small>/ 4.00</small></span></div>
+      <div style="--c:var(--mauve)"><img src="img/logo/sman20.png" alt="SMA Negeri 20 Jakarta logo"><h3>SMA Negeri 20 Jakarta</h3><span class="yr">2019 – 2022</span><span class="sub">Science Track</span><span class="gpa">87.59</span></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.skills{background:var(--aq-t)}
+.skills .wrap{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1.38fr);gap:44px;align-items:center}
+.skills .photo img{border-radius:22px;aspect-ratio:3/4;object-fit:cover;width:100%;max-width:380px;box-shadow:12px 12px 0 var(--aqua)}
+.tg h3{font-size:16px;color:var(--teal);font-weight:600;margin:20px 0 10px}
+.tg ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:10px}
+.tg li{background:#fff;border-radius:12px;padding:9px 12px;font-weight:500;font-size:15px;display:flex;align-items:center;gap:10px;border:1px solid #cfeee9}
+.tg li img,.tg li i{width:30px;height:30px;flex:none;object-fit:contain}
+.tg li i{display:grid;place-items:center;border-radius:8px;font:700 11px Outfit,sans-serif;font-style:normal}
+@media(max-width:820px){.skills .wrap{grid-template-columns:1fr}.skills .photo{display:none}.tg ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="skills" id="skills"><div class="wrap">
+  <div class="photo"><img src="img/kapal.jpg" alt="Vania on a boat during fieldwork" loading="lazy"></div>
+  <div class="tg">
+    <h2>Skills</h2>
+    <h3>Survey, mapping &amp; data tools</h3>
+    <ul id="tech"></ul>
+    <h3>Management &amp; editing tools</h3>
+    <ul id="mgmt"></ul>
+  </div>
+</div></section>
+
+<style>
+.list{display:grid;gap:18px}
+.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.act{background:#fff;border:1px solid var(--line);border-top:5px solid var(--c,var(--teal));border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:14px;box-shadow:0 6px 22px rgb(26 38 86/.06)}
+.meta{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:8px}
+.tag{font-weight:600;font-size:13px;padding:4px 12px;border-radius:99px}
+.when{color:var(--soft);font-weight:600;font-size:14.5px}
+.act h3{font-size:clamp(20px,2vw,24px)}
+.role{color:var(--c,var(--teal));font-weight:600;margin-top:6px;font-size:15.5px}
+.docs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.docs button{all:unset;cursor:zoom-in;border-radius:12px;overflow:hidden;background:var(--li-t)}
+.docs button:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.docs img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .3s}
+.docs button:hover img{transform:scale(1.05)}
+.act ul{margin:0;padding:0;list-style:none;display:grid;gap:7px}
+.act li{padding-left:20px;position:relative;font-size:15.5px}
+.act li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;border-radius:2px;background:var(--c,var(--teal));transform:rotate(45deg)}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.facts div{border-radius:12px;padding:10px 12px}
+.facts b{display:block;font:700 clamp(19px,2vw,25px)/1.15 Outfit,sans-serif}
+.facts span{font-size:13px;opacity:.9}
+.two .facts b{font-size:clamp(16px,1.45vw,20px);overflow-wrap:anywhere}
+.res{align-self:flex-start;font-weight:600;border-radius:10px;padding:5px 12px;font-size:14px}
+.foot{margin-top:auto;font-size:14.5px;border-top:1px solid var(--line);padding-top:10px}
+@media(max-width:1000px){.two{grid-template-columns:1fr}}
+@media(max-width:640px){.act{padding:16px;gap:12px}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.docs{gap:6px;grid-template-columns:1fr 1fr}.docs button:first-child{grid-column:span 2}.docs button:first-child img{aspect-ratio:16/10}}
+</style>
+<section id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <p class="lede">Applied research, field surveys, and a technology project, from data collection at sea to model training and laboratory analysis.</p>
+  <div class="list two" id="jobs"></div>
+</div></section>
+
+<style>
+#research{background:var(--li-t)}
+.ta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:18px}
+.ta div{background:#fff;border-radius:16px;padding:18px;border:1px solid var(--line);position:relative;overflow:hidden}
+.ta div::before{content:"";position:absolute;inset:0 0 auto 0;height:5px;background:var(--c)}
+.ta .y{display:inline-block;font-weight:700;font-size:13px;padding:3px 10px;border-radius:99px;margin-bottom:8px}
+.ta h4{font-size:18px;margin-bottom:8px}
+.ta ul{margin:0;padding-left:18px;color:var(--soft);font-size:15px;display:grid;gap:5px}
+.sub2{font:600 22px Outfit,sans-serif;color:var(--purple);margin:30px 0 0}
+@media(max-width:900px){.ta{grid-template-columns:1fr}}
+</style>
+<section id="research"><div class="wrap">
+  <h2>Research &amp; Teaching</h2>
+  <p class="lede">Undergraduate thesis research and three teaching assistant roles in marine data, programming, and chemistry.</p>
+  <div class="list" id="thesis"></div>
+  <h3 class="sub2">Teaching assistant, IPB University</h3>
+  <div class="ta" id="ta"></div>
+</div></section>
+
+<style>
+#projects{background:linear-gradient(135deg,var(--navy),#273473 60%,var(--teal));color:#fff}
+#projects h2,#projects .sub3{color:#fff}
+#projects .lede{color:#d7dbef}
+.maps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.sub3{font:600 22px Outfit,sans-serif;margin:30px 0 14px}
+.app{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;background:#fff;color:var(--ink);border-radius:20px;padding:22px;align-items:center}
+.app button{all:unset;cursor:zoom-in;border-radius:14px;overflow:hidden;background:#eef0f6}
+.app button:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.app img{width:100%}
+.app h3{font-size:clamp(21px,2.2vw,26px)}
+.app .role{color:var(--purple);font-weight:600;margin:6px 0 14px}
+.app ul{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:7px}
+.app li{padding-left:20px;position:relative;font-size:15.5px}
+.app li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;border-radius:2px;background:var(--purple);transform:rotate(45deg)}
+.app .facts b{font-size:clamp(17px,1.6vw,22px);overflow-wrap:anywhere}
+@media(max-width:900px){.app{grid-template-columns:1fr;padding:16px}}
+.map{all:unset;cursor:zoom-in;background:#fff;border-radius:16px;padding:10px;display:flex;flex-direction:column;gap:8px;transition:transform .15s}
+.map:hover{transform:translateY(-3px)}
+.map:focus-visible{outline:3px solid var(--aqua);outline-offset:3px}
+.map img{width:100%;aspect-ratio:1.45;object-fit:contain;background:#fff;border-radius:8px}
+.map b{font:600 16px/1.3 Outfit,sans-serif;padding:0 4px;color:var(--navy)}
+.map span{color:var(--soft);font-size:13.5px;padding:0 4px 4px;margin-top:-4px}
+.map em{font-style:normal;align-self:flex-start;margin:0 4px;font-size:12px;font-weight:700;padding:2px 9px;border-radius:99px}
+@media(max-width:1100px){.maps{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:700px){.maps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.maps{gap:10px}.map b{font-size:14.5px}.map span{font-size:12.5px}}
+</style>
+<section id="projects"><div class="wrap">
+  <h2>Projects</h2>
+  <p class="lede">A mobile app I designed for tracking daily habits, plus thematic maps built from satellite imagery, survey data, and field data.</p>
+  <div class="app" id="app"></div>
+  <h3 class="sub3">Mapping projects</h3>
+  <div class="maps" id="maps"></div>
+</div></section>
+
+<section id="competitions" style="background:var(--pk-t)"><div class="wrap">
+  <h2>Competitions</h2>
+  <p class="lede">Team Manager for IPB University’s autonomous underwater vehicle (AUV) teams, reaching the finals at both the international and national level.</p>
+  <div class="list two" id="comps"></div>
+</div></section>
+
+<style>
+.orgs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px}
+.org{border:1px solid var(--line);border-left:5px solid var(--c);border-radius:14px;padding:14px 16px;background:#fff}
+.org h4{font-size:17px;margin-bottom:3px}
+.org .t{font-weight:600;font-size:13.5px;margin-bottom:6px;color:var(--c)}
+.org p{margin:0;color:var(--soft);font-size:15px}
+@media(max-width:900px){.orgs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.orgs{grid-template-columns:1fr}}
+</style>
+<section id="organizations"><div class="wrap">
+  <h2>Organizations &amp; Committees</h2>
+  <p class="lede">Leadership in a marine conservation program, plus six roles in student organizations and committees.</p>
+  <div class="list" id="konsurv"></div>
+  <div class="orgs" id="orgs"></div>
+</div></section>
+
+<style>
+#certificates{background:var(--aq-t)}
+.certs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.cert{all:unset;cursor:zoom-in;background:#fff;border-radius:14px;padding:8px;display:flex;flex-direction:column;gap:8px;transition:transform .15s;border-bottom:4px solid var(--c)}
+.cert:hover{transform:translateY(-3px)}
+.cert:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.cert img{width:100%;aspect-ratio:3/2;object-fit:contain;background:#fff;border-radius:8px}
+.cert span{font-weight:600;font-size:14.5px;padding:0 6px 4px;color:var(--navy)}
+@media(max-width:900px){.certs{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.cert span{font-size:13.5px}}
+.lb{position:fixed;inset:0;z-index:50;background:rgb(26 38 86/.92);display:none;place-items:center;padding:20px}
+.lb.on{display:grid}
+.lb img{max-height:82vh;width:auto;max-width:min(100%,1100px);border-radius:12px;background:#fff}
+.lb p{color:#fff;text-align:center;font-weight:600;margin:14px 0 0}
+.lb button{position:absolute;top:14px;right:14px;width:48px;height:48px;border-radius:50%;border:0;background:var(--aqua);color:var(--navy);font-size:24px;cursor:pointer}
+</style>
+<section id="certificates"><div class="wrap">
+  <h2>Certificates</h2>
+  <p class="lede">Training, competition, presentation, and academic achievement certificates. Select one to enlarge.</p>
+  <div class="certs" id="certs"></div>
+</div></section>
+<div class="lb" id="lb" role="dialog" aria-modal="true"><button id="lbx" aria-label="Close">×</button><div><img id="lbi" alt=""><p id="lbt"></p></div></div>
+
+<style>
+footer{background:radial-gradient(circle at 15% 80%,rgb(220 170 168/.3),transparent 45%),linear-gradient(135deg,var(--purple),var(--navy) 60%);color:#fff;overflow:hidden}
+footer .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px;align-items:end;padding-top:44px}
+footer .pic img{width:100%;max-width:440px;margin:0 auto}
+footer .end{align-self:center;padding-bottom:44px}
+footer h2{font-size:clamp(46px,6.4vw,80px);font-weight:700;margin-bottom:12px;color:#fff}
+footer h2::after{background:linear-gradient(90deg,var(--aqua),var(--pink))}
+footer p{color:#dfe2f2;margin:0 0 22px;max-width:48ch}
+.ct{display:grid;gap:10px;max-width:520px}
+.ct a{display:flex;justify-content:space-between;gap:12px;align-items:center;min-height:56px;padding:0 20px;border-radius:14px;background:rgb(255 255 255/.1);border:1px solid rgb(255 255 255/.2);color:#fff;text-decoration:none;font-weight:600;font-size:16.5px}
+.ct a:hover{background:rgb(128 213 202/.2);border-color:var(--aqua)}
+.ct small{color:var(--aqua);font-weight:600;font-size:14px}
+.copy{text-align:center;color:#c9cde4;font-size:14px;padding:14px 0;border-top:1px solid rgb(255 255 255/.14)}
+@media(max-width:820px){footer .wrap{grid-template-columns:1fr;gap:20px;padding-top:40px}footer .end{padding-bottom:0}footer .pic{order:2}footer .pic img{max-width:300px}.ct{max-width:none}.ct a{min-height:52px;padding:0 16px;font-size:16px}}
+</style>
+<footer id="contact">
+  <div class="wrap">
+    <div class="pic"><img src="img/thanks.png" alt="Vania Zafira" loading="lazy"></div>
+    <div class="end">
+      <h2>Thank You</h2>
+      <p>Open to roles in hydrographic survey, marine data analysis, research assistance, and environmental consulting.</p>
+      <div class="ct">
+        <a href="mailto:vaniazafira45@gmail.com"><span>vaniazafira45@gmail.com</span><small>Email</small></a>
+        <a href="https://www.linkedin.com/in/vaniazafira/"><span>Vania Zafira</span><small>LinkedIn</small></a>
+        <a href="https://www.instagram.com/vaniaazrr/"><span>@vaniaazrr</span><small>Instagram</small></a>
+      </div>
+    </div>
+  </div>
+  <div class="copy">© 2026 Vania Zafira · Jakarta, Indonesia</div>
+</footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const tool=([n,f,c])=>`<li>${f?`<img src="img/logo/${f}" alt="" loading="lazy">`:`<i class="${c}">${n.slice(0,3).toUpperCase()}</i>`}${n}</li>`;
+$('tech').innerHTML=[['AutoCAD','autocad.svg'],['SketchUp','sketchup.svg'],['ArcGIS','arcgis.svg'],['QGIS','qgis.svg'],['CARIS HIPS & SIPS','caris.png'],['GLOBE','globe.png'],['Surfer','','k1'],['ODV','','k3'],['MATLAB','matlab.svg'],['Python','python.svg'],['Jupyter','jupyter.svg'],['Roboflow','roboflow.svg'],['Gradistat','excel.svg']].map(tool).join('');
+$('mgmt').innerHTML=[['Canva','canva.svg'],['Microsoft Word','word.svg'],['Excel','excel.svg'],['PowerPoint','powerpoint.svg'],['Notion','notion.svg'],['Google Calendar','gcal.svg'],['CapCut','capcut.png']].map(tool).join('');
+
+const K={Project:'k3',Research:'k2',Certification:'k4',International:'k6',National:'k2',Thesis:'k3'};
+const card=a=>`<article class="act" style="--c:${a.c}">
+ <div><div class="meta"><span class="tag ${K[a.tag]||'k5'}">${a.tag}</span><span class="when">${a.when}</span></div>
+ <h3>${a.title}</h3><div class="role">${a.role}</div></div>
+ ${a.res?`<span class="res k1">${a.res}</span>`:''}
+ <div class="docs">${a.img.map(i=>`<button data-src="img/${i[0]}.jpg" data-cap="${i[1]}"><img src="img/${i[0]}.jpg" alt="${i[1]}" loading="lazy"></button>`).join('')}</div>
+ ${a.facts?`<div class="facts">${a.facts.map((f,n)=>`<div class="${['k1','k5','k3','k2'][n]}"><b>${f[0]}</b><span>${f[1]}</span></div>`).join('')}</div>`:''}
+ <ul>${a.pts.map(p=>`<li>${p}</li>`).join('')}</ul>
+ ${a.url?`<div class="foot"><a href="${a.url}">${a.url.replace(/^https?:\/\/(www\.)?/,'').replace(/\/$/,'')}</a></div>`:''}
+</article>`;
+
+const jobs=[
+ {c:'var(--purple)',title:'ai-KAN (formerly e-KAN) — IPB University × PRIME STeP',tag:'Project',when:'2026',role:'AI Team — smart device for measuring fish length and weight',
+  img:[['aikan1','ai-KAN prototype during a pond trial at FPIK IPB'],['aikan2','The ai-KAN team at PPN Palabuhanratu'],['aikan3','ai-KAN field test at a fishing port']],
+  facts:[['1,437','labeled images'],['YOLOv11','detection model'],['2 units','Mono & Stereo'],['2 field tests','Jakarta & Palabuhanratu']],
+  pts:['Labeled an image dataset of fish and non-fish objects to train automated fish detection.','Trained a YOLOv11 model deployed on a Raspberry Pi inside the device.','Supported two device versions: ai-KAN Mono for fish auction halls and ai-KAN Stereo for dockside unloading.','Took part in pond trials at FPIK IPB, the first field test at PPS Nizam Zachman Jakarta, and the second field test at PPN Palabuhanratu.']},
+ {c:'var(--teal)',title:'Indonesian Navy Hydro-Oceanographic Center (Pushidrosal)',tag:'Research',when:'Nov 2025 – Jun 2026',role:'Bathymetric and hydroacoustic survey',
+  img:[['pushidros1','Multibeam echosounder backscatter data'],['pushidros2','Onboard during the survey'],['pushidros3','Multibeam echosounder equipment']],
+  facts:[['MBES','multibeam echosounder'],['2 sites','Nias & Jakarta Bay'],['CARIS 11.3','HIPS and SIPS'],['GLOBE','backscatter processing']],
+  pts:['Acquired bathymetry and backscatter data using a multibeam echosounder on survey vessels.','Processed multibeam survey data in CARIS HIPS and SIPS 11.3 and GLOBE.','Analyzed bathymetry and backscatter results for the waters of Nias Island, North Sumatra, and Jakarta Bay.']},
+ {c:'var(--mauve)',title:'National Research and Innovation Agency (BRIN), Bandung',tag:'Research',when:'Mar – May 2026',role:'Seabed sediment grain-size analysis',
+  img:[['brin1','BRIN sediment analysis laboratory'],['brin2','Seabed sediment samples'],['brin3','Preparing sediment samples']],
+  facts:[['Mastersizer','2000 laser analyzer'],['GRADISTAT','sediment statistics'],['Folk & Ward','classification'],['Lab','sample preparation']],
+  pts:['Prepared seabed sediment samples for laboratory analysis.','Measured grain size using a Mastersizer 2000.','Classified sediment types and computed grain-size statistics using GRADISTAT.','Produced Folk & Ward classification triangles to characterize seabed sediments.']},
+ {c:'var(--navy)',title:'Jakarta Pusat Regional Vocational Training Center (PPKD)',tag:'Certification',when:'Jul – Sep 2026',role:'Building Construction Drawing with AutoCAD',
+  img:[['ppkd1','BNSP competency certificate — CAD Operations'],['ppkd2','AutoCAD construction drawings'],['ppkd3','Training participants at PPKD Jakarta Pusat']],
+  facts:[['240 hrs','training'],['45 days','technical drawing'],['BNSP','CAD Operations certified'],['SketchUp','3D basics']],
+  pts:['Completed 240 hours (45 working days) of technical drawing training.','Passed the AutoCAD practical competency test and written exam, earning a BNSP certificate in CAD Operations.','Produced building construction drawings and learned the fundamentals of SketchUp.']}
+];
+$('jobs').innerHTML=jobs.map(card).join('');
+
+$('thesis').innerHTML=card({c:'var(--purple)',title:'Seabed Sediment Mapping Using Multibeam Echosounder and Sediment Validation Data',tag:'Thesis',when:'2026',role:'Undergraduate thesis · Nias Island waters, North Sumatra',
+  img:[['peta/nias-mbes','MBES survey lines and sediment sampling points, Nias Island'],['pushidros1','Multibeam backscatter data'],['brin2','Sediment samples for grain-size validation']],
+  pts:['Processed and analyzed multibeam echosounder (MBES) bathymetry and backscatter data for seabed sediment mapping.','Conducted laboratory grain-size analysis to characterize seabed sediment properties.','Integrated acoustic backscatter with sediment validation data to examine how seabed characteristics shape acoustic response.','Applied quantitative and statistical analysis to evaluate the relationship between backscatter and sediment grain size.']});
+
+const ta=[
+ ['var(--teal)','k2','2025','Marine Data Analysis and Numerical Methods',['Assisted in delivering course learning activities.','Prepared learning materials, exercises, and assessments.','Helped students apply analytical and numerical methods to marine data.']],
+ ['var(--purple)','k3','2024','Ocean Big Data',['Taught Python fundamentals for marine data processing.','Guided students in handling large-scale marine datasets with Python.','Supported basic programming skills for data analysis workflows.']],
+ ['var(--mauve)','k4','2024','General Chemistry',['Ran laboratory sessions and guided students through experiments.','Helped with data collection and interpretation of results.','Supported lab preparation and safe, standard procedures.']]
+];
+$('ta').innerHTML=ta.map(t=>`<div style="--c:${t[0]}"><span class="y ${t[1]}">${t[2]}</span><h4>${t[3]}</h4><ul>${t[4].map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+
+const maps=[
+ ['nias-mbes','MBES Survey Lines and Sediment Sampling Points','Nias Island waters, North Sumatra · thesis data','Seabed','k3'],
+ ['halsel-klorofil','Chlorophyll-a Map','South Halmahera','Ocean color','k2'],
+ ['halut-spl','Sea Surface Temperature Map','North Halmahera','Ocean temperature','k4'],
+ ['seribu-karang','Live Coral Map','Kelapa and Harapan Islands, Thousand Islands · Sentinel-2A imagery','Coral habitat','k5'],
+ ['lokasi-magang','Internship Location Map','Source: Google Earth Pro','Location','k6']
+];
+$('maps').innerHTML=maps.map(m=>`<button class="map" data-src="img/peta/${m[0]}.jpg" data-cap="${m[1]} — ${m[2]}"><img src="img/peta/${m[0]}.jpg" alt="${m[1]}" loading="lazy"><em class="${m[4]}">${m[3]}</em><b>${m[1]}</b><span>${m[2]}</span></button>`).join('');
+
+$('app').innerHTML=`<button data-src="img/app-habit.jpg" data-cap="Daily habit tracker app — 7 screens"><img src="img/app-habit.jpg" alt="Seven screens of a daily habit tracker app" loading="lazy"></button>
+<div><div class="meta"><span class="tag k3">App design</span><span class="when">Personal project</span></div>
+<h3>Daily Habit Tracker App</h3><div class="role">Routines, worship, health, and personal finance in one app</div>
+<div class="facts"><div class="k1"><b>7</b><span>app screens</span></div><div class="k5"><b>4</b><span>trackers</span></div><div class="k3"><b>Voice</b><span>transaction input</span></div><div class="k2"><b>Reminders</b><span>daily alerts</span></div></div>
+<ul><li>Home dashboard with daily progress, today’s routines, and a motivational quote.</li><li>Routine checklists grouped into morning, afternoon, and evening, with a completion rate and streak.</li><li>Worship tracker with location-based prayer times, a worship checklist, and a daily reflection.</li><li>Health tracker for exercise, water intake targets, fruit and vegetable intake, and vitamins.</li><li>Finance tracker with balance, savings target, and a monthly expense chart; transactions can be recorded by voice and filled into a form automatically.</li><li>Reminder settings for prayers, exercise, drinking water, vitamins, and daily routines.</li></ul></div>`;
+
+const comps=[
+ {c:'var(--navy)',title:'Singapore AUV Challenge (SAUVC) 2024',tag:'International',when:'Nov 2023 – Apr 2024',role:'Team N5 AUV, IPB University · Team Manager',url:'https://sauvc.org/',res:'Finalist · Singapore, April 2024',
+  img:[['sauvc1','Team IPB at the Singapore AUV Challenge'],['sauvc2','Singapore'],['sauvc3','The team with the AUV']],
+  pts:['Coordinated the team and assigned tasks across the electronics, mechanical, and programming divisions to develop an autonomous underwater vehicle.','Handled all competition paperwork and logistics, from passports and permits to pool-testing schedules.','Represented IPB University alongside other Indonesian teams at an international marine robotics competition.']},
+ {c:'var(--teal)',title:'Indonesian Underwater Robot Contest (KRBAI) 2024',tag:'National',when:'Feb – Jul 2024',role:'Team N4-AUV, IPB University · Team Manager',url:'https://www.ums.ac.id/kri2024',res:'Finalist · Top 6 nationally · Solo, July 2024',
+  img:[['kri1','Team IPB at the Indonesian Robot Contest'],['kri2','Pool testing the robot'],['kri3','Preparing the underwater robot']],
+  pts:['Managed the team’s workflow and timeline, from robot development and pool testing to competition day.','Handled registration, permits, and travel logistics to Universitas Muhammadiyah Surakarta.','Part of the Indonesian Robot Contest (KRI) 2024, organized by the national talent development agency (BPTI).']}
+];
+$('comps').innerHTML=comps.map(card).join('');
+
+$('konsurv').innerHTML=card({c:'var(--mauve)',title:'Project Leader, KONSURV 2024',tag:'HIMITEKA IPB · Academic & Professional Division',when:'Feb – Dec 2024',role:'Marine and coastal conservation program · Mundu Pesisir Village, Cirebon',
+  img:[['konsurv1','Presenting the conservation results at the ISOI Annual Scientific Meeting 2024'],['konsurv2','Planting mangroves in Mundu Pesisir'],['konsurv3','KONSURV 2024 activities']],
+  facts:[['49','committee members'],['2,500','mangrove seedlings'],['10','high schools involved'],['2×','post-planting monitoring']],
+  pts:['Led the planning and implementation of a program combining environmental campaigns, competitions, community engagement, mangrove rehabilitation, and coastal clean-up.','Led a 49-person committee across the events, public relations, media branding, and sponsorship divisions.','Partnered with Mustela Indonesia to plant 2,500 mangrove seedlings with local government representatives, lecturers, residents, and students from 10 high schools.','Organized a workshop on turning mangrove products into local food, a week-long awareness campaign, and essay, poster, and video competitions.','Coordinated post-planting monitoring up to six months after planting, then wrote a journal paper on the results and presented it at ISOI.']});
+
+const orgs=[
+ ['var(--teal)','MITR FPIK IPB','External Relations Division','Jul 2024 – Jul 2025','Sought collaboration partners in robotics and marine instrumentation.'],
+ ['var(--purple)','PJK C-DAY 2024','Group Mentor','Jul – Aug 2024','Mentored new students during faculty orientation.'],
+ ['var(--mauve)','Panti Goceng','Treasurer, Public Relations','Oct 2022 – Feb 2023','Managed the division’s finances and built relationships with orphanages in Bogor.'],
+ ['var(--navy)','BEM KM IPB, Gagas Masa Cabinet','Social & Political Affairs Division','Oct – Dec 2022','Advocated for agricultural legislation on National Farmers’ Day.'],
+ ['var(--teal)','Passion × FESMA IPB','Events Division','Oct – Dec 2022','Planned and coordinated events to keep them on schedule.'],
+ ['var(--purple)','Jakarta Community','Public Relations Division','Aug 2022 – Aug 2023','Built relationships with communities outside Jakarta, alumni, and new students.']
+];
+$('orgs').innerHTML=orgs.map(o=>`<div class="org" style="--c:${o[0]}"><h4>${o[1]}</h4><div class="t">${o[2]} · ${o[3]}</div><p>${o[4]}</p></div>`).join('');
+
+const certs=[['c-ppkd','AutoCAD Training, PPKD Jakarta Pusat','var(--navy)'],['c-isoi','Presenter, ISOI Annual Scientific Meeting 2024','var(--teal)'],['c-kri','Finalist, Indonesian Robot Contest 2024','var(--purple)'],['c-sauvc','Singapore AUV Challenge 2024','var(--aqua)'],['c-poster','Favorite Poster Award','var(--mauve)'],['c-olimpiade','National Geography Olympiad','var(--pink)'],['c-siswi','Outstanding Student Award','var(--teal)'],['c-7habits','7 Habits','var(--purple)'],['c-dugen','Speaker, Duta Genre','var(--mauve)']];
+$('certs').innerHTML=certs.map(c=>`<button class="cert" style="--c:${c[2]}" data-src="img/${c[0]}.jpg" data-cap="${c[1]}"><img src="img/${c[0]}.jpg" alt="${c[1]} certificate" loading="lazy"><span>${c[1]}</span></button>`).join('');
+
+const lb=$('lb');
+const close=()=>lb.classList.remove('on');
+document.addEventListener('click',e=>{const b=e.target.closest('[data-src]');if(!b)return;$('lbi').src=b.dataset.src;$('lbi').alt=b.dataset.cap;$('lbt').textContent=b.dataset.cap;lb.classList.add('on');$('lbx').focus()});
+$('lbx').addEventListener('click',close);
+lb.addEventListener('click',e=>{if(e.target===lb)close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+}
+</script>
+</body>
+</html>
