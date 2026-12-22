@@ -3,407 +3,507 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vania Zafira — Portofolio</title>
-<meta name="claude:search" content="Personal portfolio website of a marine science and technology graduate: profile, key figures, education, skills with logos, work and research experience, thesis, teaching assistantships, projects (a habit tracker app and maps), underwater robotics competitions, organizations, certificates, and contact. Night-beach palette of navy, purple, mauve, dusty pink, aqua, and teal with colorful tiles and tags. Like an online CV or personal website.">
+<title>Vania Zafira — Portfolio (Pink)</title>
+<meta name="claude:search" content="Bilingual (English and Indonesian) interactive personal portfolio of a marine science and technology graduate, in professional rose and berry pink tones. Tabs switch between experiences, projects and competitions, photo carousels have arrows, skills can be filtered, sections fade in while scrolling, and certificates open in a lightbox. Like an online CV or personal website.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--navy:#1a2656;--purple:#665a88;--mauve:#9e6987;--pink:#dcaaa8;--aqua:#80d5ca;--teal:#308196;
---bg:#fff;--ink:#1a2656;--soft:#4d5675;--line:#e3e5ef;--aq-t:#e8f7f5;--li-t:#efecf5;--pk-t:#f9eeed}
+:root{color-scheme:light;--berry:#5c1739;--berry2:#7d2450;--rose:#b83b6e;--rose2:#d9668f;--p1:#fbe4ec;--p2:#f6d3e0;--p3:#efc0d2;--card:#fff6f9;--ink:#3a1027;--soft:#7a4a60;--line:#ecc3d3}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3,h4{font-family:Outfit,Inter,sans-serif;line-height:1.15;margin:0;font-weight:600;color:var(--navy)}
-h2{font-size:clamp(28px,3.4vw,38px);margin-bottom:8px}
-.lede{color:var(--soft);margin:0 0 24px;max-width:75ch}
-h2::after{content:"";display:block;width:64px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--teal),var(--aqua),var(--pink),var(--mauve));margin-top:10px}
-a{color:var(--teal)}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--p1);color:var(--ink);font:16px/1.65 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{margin:0;line-height:1.2;color:var(--berry);font-weight:700}
+a{color:var(--rose)}
 img{display:block;max-width:100%}
-.wrap{max-width:1320px;margin:0 auto;padding:0 20px}
-section{padding:52px 0}
-.k1{background:var(--aqua);color:var(--navy)}.k2{background:var(--teal);color:#fff}.k3{background:var(--purple);color:#fff}.k4{background:var(--mauve);color:#fff}.k5{background:var(--pink);color:var(--navy)}.k6{background:var(--navy);color:#fff}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+section{padding:64px 0;position:relative}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--rose);margin-bottom:8px}
+.sh{margin-bottom:26px}
+.sh h2{font-size:clamp(26px,3vw,34px)}
+.sh p{margin:6px 0 0;color:var(--soft);max-width:62ch}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-
 <style>
-nav{position:sticky;top:0;z-index:20;background:rgb(26 38 86/.94);backdrop-filter:blur(10px)}
-nav .wrap{display:flex;align-items:center;gap:20px;height:62px}
-.logo{font:600 20px Outfit,sans-serif;color:#fff;text-decoration:none;flex:none}
-.logo b{color:var(--aqua)}
-.links{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
-.links a{flex:none;color:#d7dbef;text-decoration:none;font-size:15px;font-weight:500;padding:9px 11px;border-radius:99px}
-.links a:hover{color:var(--navy);background:var(--aqua)}
-@media(max-width:760px){nav .wrap{height:auto;flex-wrap:wrap;gap:0;padding-top:10px}.links{margin:0 -12px;width:calc(100% + 24px);padding-bottom:4px}}
+nav{position:sticky;top:0;z-index:30;background:rgb(92 23 57/.92);backdrop-filter:blur(12px)}
+nav .wrap{display:flex;align-items:center;gap:18px;height:64px}
+.logo{font-weight:800;font-size:18px;color:#fff;text-decoration:none;flex:none}
+.logo span{color:var(--rose2)}
+.links{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;margin-left:auto;scroll-behavior:smooth}
+.links a{flex:none;color:#f3cfdc;text-decoration:none;font-size:14.5px;font-weight:600;padding:9px 11px;border-radius:8px;position:relative;transition:color .3s,background .3s}
+.links a:hover{color:#fff;background:rgb(255 255 255/.08)}
+.links a.on{color:#fff}
+.links a.on::after{content:"";position:absolute;left:11px;right:11px;bottom:3px;height:2px;border-radius:2px;background:var(--rose2)}
+.lang{display:flex;flex:none;border:1px solid rgb(255 255 255/.25);border-radius:99px;padding:3px}
+.lang button{border:0;background:none;font:700 13px "Plus Jakarta Sans",sans-serif;color:#f3cfdc;padding:7px 12px;border-radius:99px;cursor:pointer;min-height:34px;transition:background .3s,color .3s}
+.lang button[aria-pressed=true]{background:#fff;color:var(--berry)}
+.prog{position:absolute;left:0;bottom:0;height:3px;background:linear-gradient(90deg,var(--rose2),#f7b6cc);width:0}
+@media(max-width:860px){nav .wrap{height:auto;flex-wrap:wrap;gap:0 10px;padding-top:10px}.lang{margin-left:auto}.links{order:3;margin:4px -11px 0;width:calc(100% + 22px);padding-bottom:4px}}
 </style>
 <nav><div class="wrap">
-  <a class="logo" href="#top">Vania Zafira<b>.</b></a>
-  <div class="links">
-    <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#research">Research &amp; Teaching</a><a href="#projects">Projects</a><a href="#competitions">Competitions</a><a href="#organizations">Organizations</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a>
-  </div>
-</div></nav>
+  <a class="logo" href="#top">Vania Zafira<span>.</span></a>
+  <div class="links" id="links"></div>
+  <div class="lang" role="group" aria-label="Language"><button id="b-en" aria-pressed="true">EN</button><button id="b-id" aria-pressed="false">ID</button></div>
+</div><div class="prog" id="prog"></div></nav>
 
 <style>
-.hero{background:radial-gradient(circle at 85% 20%,rgb(128 213 202/.28),transparent 45%),linear-gradient(135deg,var(--navy) 0%,#2d3170 45%,var(--purple) 100%);color:#fff;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px;align-items:end;padding-top:40px}
-.hero .txt{align-self:center;padding-bottom:36px}
-.hero h1{font-size:clamp(44px,6vw,72px);font-weight:700;line-height:1.02;color:#fff}
-.deg{font-size:clamp(17px,1.9vw,21px);color:var(--aqua);margin:12px 0 14px;font-weight:500}
-.hero p{color:#dfe2f2;margin:0 0 20px;max-width:62ch;font-size:16.5px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
-.chip{border-radius:99px;padding:6px 14px;font-size:14.5px;font-weight:600}
-.btns{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:99px;font-weight:600;text-decoration:none;font-size:15.5px}
-.btn.p{background:var(--aqua);color:var(--navy)}
-.btn.s{border:1.5px solid var(--pink);color:#fff}
-.portrait{position:relative;justify-self:center;width:min(100%,400px);aspect-ratio:4/5}
-.portrait::before{content:"";position:absolute;left:6%;right:6%;bottom:0;top:12%;border-radius:200px 200px 0 0;background:linear-gradient(180deg,var(--pink),var(--mauve))}
-.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:bottom}
-.stats{background:rgb(255 255 255/.08);border-top:1px solid rgb(255 255 255/.14)}
-.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;padding-block:18px}
-.stats div{padding:4px 18px;border-left:3px solid var(--c)}
-.stats b{display:block;font:700 clamp(24px,3vw,34px)/1.1 Outfit,sans-serif;color:var(--c)}
-.stats span{font-size:14px;color:#dfe2f2}
-@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:8px;padding-top:22px}.hero .txt{padding:6px 0 22px}.hero h1{font-size:clamp(30px,7.6vw,44px)}.deg{font-size:15px;margin:8px 0 10px}.hero p{display:none}.chips{gap:6px;margin-bottom:16px}.chip{font-size:12.5px;padding:5px 10px}.btn{min-height:42px;padding:0 15px;font-size:14px}.portrait{width:100%;aspect-ratio:3/4.4;margin-right:-8px}.portrait img{transform:scale(1.32);transform-origin:50% 100%}.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 0}}
+.hero{background:radial-gradient(circle at 80% 25%,rgb(217 102 143/.35),transparent 50%),linear-gradient(135deg,var(--berry) 0%,var(--berry2) 55%,var(--rose) 100%);color:#fff;overflow:hidden}
+.hero>.wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:36px;align-items:end;padding-top:48px}
+.hero .txt{align-self:center;padding-bottom:44px}
+.hero .eyebrow{color:#f7b6cc}
+.hero h1{color:#fff;font-size:clamp(40px,5.4vw,64px);font-weight:800;letter-spacing:-.02em;line-height:1.05}
+.hero .role{font-size:clamp(17px,1.8vw,20px);color:#fbdce7;margin:14px 0 16px;font-weight:500;min-height:1.6em}
+.hero .sum{color:#f6d3e0;max-width:60ch;margin:0 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:10px;font-weight:700;text-decoration:none;font-size:15px;transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s}
+.btn.p{background:#fff;color:var(--berry)}
+.btn.s{border:1.5px solid rgb(255 255 255/.55);color:#fff}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgb(0 0 0/.18)}
+.btn .ar{transition:transform .3s}.btn:hover .ar{transform:translateX(4px)}
+.photo{position:relative;justify-self:center;width:min(100%,380px);aspect-ratio:4/5}
+.photo::before{content:"";position:absolute;left:8%;right:8%;bottom:0;top:14%;border-radius:999px 999px 0 0;background:linear-gradient(180deg,#f7b6cc,#c24d7c)}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:bottom}
+.kpi{background:rgb(0 0 0/.16);border-top:1px solid rgb(255 255 255/.14)}
+.kpi .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding-block:20px}
+.kpi .wrap>div{padding:2px 18px;border-left:1px solid rgb(255 255 255/.2)}
+.kpi .wrap>div:first-child{border-left:0;padding-left:0}
+.kpi b{display:block;font-size:clamp(24px,2.8vw,32px);font-weight:800;color:#fff}
+.kpi span{font-size:13.5px;color:#f6d3e0}
+.down{position:absolute;left:50%;bottom:112px;transform:translateX(-50%);width:42px;height:42px;border-radius:50%;border:1.5px solid rgb(255 255 255/.5);display:grid;place-items:center;color:#fff;text-decoration:none;animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,8px)}}
+.hero{position:relative}
+@media(max-width:820px){.down{display:none}.hero>.wrap{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);grid-template-areas:'h p' 'r p' 's s' 'b b';gap:0 12px;padding-top:24px}.hero .txt{display:contents}.hero .eyebrow{display:none}.hero h1{grid-area:h;align-self:end;font-size:clamp(28px,7.5vw,40px)}.hero .role{grid-area:r;align-self:start;font-size:14.5px;margin:8px 0 0}.hero .sum{grid-area:s;margin:18px 0 16px;font-size:15px}.btns{grid-area:b;padding-bottom:26px}.btns .btn{flex:1;justify-content:center;padding:0 12px}.photo{grid-area:p;width:100%;aspect-ratio:3/4.2}.kpi .wrap{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 0}.kpi .wrap>div:nth-child(3){border-left:0;padding-left:0}}
 </style>
 <header class="hero" id="top">
   <div class="wrap">
     <div class="txt">
+      <div class="eyebrow" data-t="hello"></div>
       <h1>Vania Zafira, S.Kel.</h1>
-      <div class="deg">B.Sc. in Marine Science and Technology, IPB University</div>
-      <p>Marine science graduate experienced in multibeam echosounder surveys, seabed sediment analysis, marine data processing with Python, and community-based coastal conservation.</p>
-      <div class="chips"><span class="chip k1">Hydroacoustics</span><span class="chip k5">Marine Technology</span><span class="chip k2">Python Programming</span><span class="chip k4">AutoCAD Design</span></div>
+      <div class="role" data-t="role"></div>
+      <p class="sum" data-t="sum"></p>
       <div class="btns">
-        <a class="btn p" href="#contact">Contact Me</a>
-        <a class="btn s" href="https://www.linkedin.com/in/vaniazafira/">LinkedIn</a>
+        <a class="btn p" id="cvlink" href="files/CV-Vania-Zafira-EN.pdf"><span data-t="cv"></span><span class="ar">↓</span></a>
+        <a class="btn s" href="#contact"><span data-t="contact"></span><span class="ar">→</span></a>
       </div>
     </div>
-    <div class="portrait"><img src="img/hero.png" alt="Vania Zafira in an IPB University jacket"></div>
+    <div class="photo"><img src="img/hero.png" alt="Vania Zafira"></div>
   </div>
-  <div class="stats"><div class="wrap">
-    <div style="--c:var(--aqua)"><b>3.60</b><span>GPA out of 4.00, IPB University</span></div>
-    <div style="--c:var(--pink)"><b>2 finals</b><span>International &amp; national underwater robotics</span></div>
-    <div style="--c:#b9b0d8"><b>3</b><span>Teaching assistant roles</span></div>
-    <div style="--c:var(--aqua)"><b>2,500</b><span>Mangrove seedlings planted</span></div>
-  </div></div>
+  <a class="down" href="#about" aria-label="Scroll down">↓</a>
+  <div class="kpi"><div class="wrap" id="kpi"></div></div>
 </header>
 
 <style>
-.about .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:44px;align-items:start}
-.about p{color:var(--soft);font-size:17px;margin:0 0 14px;max-width:64ch}
-.about p b{color:var(--navy);font-weight:600}
-.soft{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
-.soft span{border-radius:10px;padding:6px 12px;font-size:14.5px;font-weight:600}
+.about{background:var(--p1)}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px}
+.about p{color:var(--soft);font-size:16.5px;margin:0 0 14px}
+.about p b{color:var(--berry)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.tags span{background:var(--p2);color:var(--berry2);font-weight:600;font-size:14px;padding:6px 12px;border-radius:8px;transition:transform .3s,background .3s;cursor:default}
+.tags span:hover{transform:translateY(-2px);background:var(--p3)}
 .edu{display:grid;gap:12px}
-.edu div{background:#fff;border:1px solid var(--line);border-left:5px solid var(--c);border-radius:16px;padding:16px 20px;display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:2px 16px;align-items:center}
-.edu img{grid-row:span 2;width:56px;height:56px;object-fit:contain}
-.edu h3{font-size:19px}
-.edu .yr{color:var(--teal);font-weight:600;font-size:14.5px;white-space:nowrap;text-align:right}
-.edu .sub{color:var(--soft);font-size:15px}
-.edu .gpa{font:700 22px Outfit,sans-serif;color:var(--purple);text-align:right}
-.edu .gpa small{font-size:12px;color:var(--soft)}
-@media(max-width:820px){.about .wrap{grid-template-columns:1fr;gap:20px}.edu div{grid-template-columns:44px minmax(0,1fr) auto;padding:14px}.edu img{width:44px;height:44px}}
+.edu div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:2px 14px;align-items:center;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+.edu div:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgb(92 23 57/.12)}
+.edu img{grid-row:span 2;width:52px;height:52px;object-fit:contain}
+.edu h3{font-size:17.5px}
+.edu .yr{font-size:14px;color:var(--rose);font-weight:700;text-align:right;white-space:nowrap}
+.edu .sub{font-size:14.5px;color:var(--soft)}
+.edu .g{font-weight:800;color:var(--berry);text-align:right;font-size:19px}
+.edu .g small{font-size:12px;color:var(--soft);font-weight:500}
+@media(max-width:860px){.about .wrap{grid-template-columns:1fr;gap:28px}}
 </style>
 <section class="about" id="about"><div class="wrap">
-  <div>
-    <h2>About Me</h2>
-    <p style="margin-top:20px">Marine Science and Technology graduate from IPB University (GPA 3.60/4.00) with a strong interest in <b>hydroacoustics</b>, <b>oceanography</b>, <b>software development</b>, and <b>building construction design using AutoCAD</b>.</p>
-    <p>Experienced in <b>marine field surveys</b>, <b>multibeam echosounder (MBES) data processing</b>, <b>environmental data analysis</b>, and <b>community-based conservation</b>. My thesis mapped seabed sediments around Nias Island by combining MBES backscatter with laboratory grain-size data.</p>
-    <div class="soft"><span class="k1">Communication</span><span class="k5">Adaptability</span><span class="k3">Problem solving</span><span class="k2">Time management</span><span class="k4">Team leadership</span></div>
+  <div class="rv">
+    <div class="eyebrow" data-t="aboutE"></div>
+    <h2 style="font-size:clamp(26px,3vw,34px);margin-bottom:16px" data-t="aboutH"></h2>
+    <p data-t="about1"></p>
+    <p data-t="about2"></p>
+    <div class="tags" id="soft"></div>
   </div>
-  <div>
-    <h2>Education</h2>
-    <div class="edu" style="margin-top:20px">
-      <div style="--c:var(--teal)"><img src="img/logo/ipb.png" alt="IPB University logo"><h3>IPB University</h3><span class="yr">2022 – 2026</span><span class="sub">B.Sc. in Marine Science and Technology</span><span class="gpa">3.60 <small>/ 4.00</small></span></div>
-      <div style="--c:var(--mauve)"><img src="img/logo/sman20.png" alt="SMA Negeri 20 Jakarta logo"><h3>SMA Negeri 20 Jakarta</h3><span class="yr">2019 – 2022</span><span class="sub">Science Track</span><span class="gpa">87.59</span></div>
+  <div class="rv">
+    <div class="eyebrow" data-t="eduE"></div>
+    <h2 style="font-size:clamp(22px,2.4vw,28px);margin-bottom:16px" data-t="eduH"></h2>
+    <div class="edu">
+      <div><img src="img/logo/ipb.png" alt="IPB University"><h3>IPB University</h3><span class="yr">2022 – 2026</span><span class="sub" data-t="deg"></span><span class="g">3.60 <small>/ 4.00</small></span></div>
+      <div><img src="img/logo/sman20.png" alt="SMA Negeri 20 Jakarta"><h3>SMA Negeri 20 Jakarta</h3><span class="yr">2019 – 2022</span><span class="sub" data-t="sma"></span><span class="g">87.59</span></div>
     </div>
   </div>
 </div></section>
 
 <style>
-.skills{background:var(--aq-t)}
-.skills .wrap{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1.38fr);gap:44px;align-items:center}
-.skills .photo img{border-radius:22px;aspect-ratio:3/4;object-fit:cover;width:100%;max-width:380px;box-shadow:12px 12px 0 var(--aqua)}
-.tg h3{font-size:16px;color:var(--teal);font-weight:600;margin:20px 0 10px}
-.tg ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:10px}
-.tg li{background:#fff;border-radius:12px;padding:9px 12px;font-weight:500;font-size:15px;display:flex;align-items:center;gap:10px;border:1px solid #cfeee9}
-.tg li img,.tg li i{width:30px;height:30px;flex:none;object-fit:contain}
-.tg li i{display:grid;place-items:center;border-radius:8px;font:700 11px Outfit,sans-serif;font-style:normal}
-@media(max-width:820px){.skills .wrap{grid-template-columns:1fr}.skills .photo{display:none}.tg ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* tabs + panels */
+.tabs{display:flex;flex-direction:column;gap:8px}
+.tab{all:unset;cursor:pointer;display:block;padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:rgb(255 246 249/.55);transition:background .35s,border-color .35s,transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s;position:relative}
+.tab:hover{transform:translateX(4px);background:var(--card)}
+.tab small{display:block;font-size:12.5px;font-weight:700;color:var(--rose)}
+.tab b{display:block;font-size:15px;color:var(--berry);line-height:1.35;margin-top:2px}
+.tab[aria-selected=true]{background:var(--berry);border-color:var(--berry);box-shadow:0 10px 24px rgb(92 23 57/.25)}
+.tab[aria-selected=true] small{color:#f7b6cc}.tab[aria-selected=true] b{color:#fff}
+.tab[aria-selected=true]::after{content:"→";position:absolute;right:14px;top:50%;transform:translateY(-50%);color:#fff;font-weight:700}
+.tab:focus-visible{outline:3px solid var(--rose2);outline-offset:2px}
+.pane{animation:fadeUp .55s cubic-bezier(.2,.7,.2,1)}
+.split{display:grid;grid-template-columns:minmax(0,.36fr) minmax(0,1fr);gap:22px;align-items:start}
+.htabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.htab{all:unset;cursor:pointer;padding:10px 18px;border-radius:99px;border:1.5px solid var(--line);font-weight:700;font-size:14.5px;color:var(--berry2);background:rgb(255 246 249/.55);transition:all .35s cubic-bezier(.2,.7,.2,1)}
+.htab:hover{transform:translateY(-2px)}
+.htab[aria-selected=true]{background:var(--berry);border-color:var(--berry);color:#fff}
+.htab:focus-visible{outline:3px solid var(--rose2);outline-offset:2px}
+@media(max-width:860px){.split{grid-template-columns:1fr}.tabs{flex-direction:row;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;scrollbar-width:thin}.tab{flex:none;width:240px;scroll-snap-align:start}.tab:hover{transform:none}.tab[aria-selected=true]::after{content:none}}
+/* card */
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;display:grid;gap:14px;box-shadow:0 10px 30px rgb(92 23 57/.07)}
+.card .top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:start}
+.card h3{font-size:clamp(18px,1.8vw,21px)}
+.card .org2{color:var(--soft);font-weight:600;font-size:15px;margin-top:4px}
+.pill{font-size:12.5px;font-weight:700;padding:4px 10px;border-radius:99px;background:var(--p2);color:var(--berry2);white-space:nowrap}
+.pill.r{background:var(--rose);color:#fff}.pill.n{background:var(--berry);color:#fff}
+.card ul{margin:0;padding:0;list-style:none;display:grid;gap:7px}
+.card li{padding-left:18px;position:relative;font-size:15.5px;color:#4a2236}
+.card li::before{content:"";position:absolute;left:0;top:.68em;width:6px;height:6px;border-radius:50%;background:var(--rose)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;font-weight:600;color:var(--berry2);background:var(--p2);padding:4px 10px;border-radius:6px}
+.when{font-size:14px;font-weight:700;color:var(--rose)}
+/* carousel */
+.car{position:relative}
+.track{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;border-radius:12px}
+.track::-webkit-scrollbar{display:none}
+.track>button{all:unset;cursor:zoom-in;flex:0 0 calc((100% - 8px)/2);scroll-snap-align:start;border-radius:12px;overflow:hidden;background:var(--p2)}
+.track>button:focus-visible{outline:3px solid var(--rose);outline-offset:-3px}
+.track img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.track>button:hover img{transform:scale(1.06)}
+.car.one .track>button{flex-basis:100%}
+.arr{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:0;background:rgb(255 246 249/.95);color:var(--berry);font-size:20px;font-weight:700;cursor:pointer;box-shadow:0 6px 18px rgb(92 23 57/.25);display:grid;place-items:center;transition:transform .3s,background .3s,opacity .3s;z-index:2}
+.arr:hover{transform:translateY(-50%) scale(1.1);background:#fff}
+.arr:focus-visible{outline:3px solid var(--rose2)}
+.arr.l{left:-12px}.arr.r2{right:-12px}
+.arr[disabled]{opacity:0;pointer-events:none}
+.dots{display:flex;gap:6px;justify-content:center;margin-top:10px}
+.dots i{width:8px;height:8px;border-radius:99px;background:var(--line);transition:width .35s,background .35s}
+.dots i.on{width:22px;background:var(--rose)}
+@media(max-width:640px){.track>button{flex-basis:82%}.arr{width:38px;height:38px}.arr.l{left:-6px}.arr.r2{right:-6px}}
 </style>
-<section class="skills" id="skills"><div class="wrap">
-  <div class="photo"><img src="img/kapal.jpg" alt="Vania on a boat during fieldwork" loading="lazy"></div>
-  <div class="tg">
-    <h2>Skills</h2>
-    <h3>Survey, mapping &amp; data tools</h3>
-    <ul id="tech"></ul>
-    <h3>Management &amp; editing tools</h3>
-    <ul id="mgmt"></ul>
-  </div>
+
+<section id="experience" style="background:var(--p2)"><div class="wrap">
+  <div class="sh rv"><div class="eyebrow" data-t="expE"></div><h2 data-t="expH"></h2><p data-t="expP"></p></div>
+  <div class="split rv"><div class="tabs" role="tablist" id="jtabs"></div><div id="jpane"></div></div>
 </div></section>
 
 <style>
-.list{display:grid;gap:18px}
-.two{grid-template-columns:repeat(2,minmax(0,1fr))}
-.act{background:#fff;border:1px solid var(--line);border-top:5px solid var(--c,var(--teal));border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:14px;box-shadow:0 6px 22px rgb(26 38 86/.06)}
-.meta{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:8px}
-.tag{font-weight:600;font-size:13px;padding:4px 12px;border-radius:99px}
-.when{color:var(--soft);font-weight:600;font-size:14.5px}
-.act h3{font-size:clamp(20px,2vw,24px)}
-.role{color:var(--c,var(--teal));font-weight:600;margin-top:6px;font-size:15.5px}
-.docs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
-.docs button{all:unset;cursor:zoom-in;border-radius:12px;overflow:hidden;background:var(--li-t)}
-.docs button:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
-.docs img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .3s}
-.docs button:hover img{transform:scale(1.05)}
-.act ul{margin:0;padding:0;list-style:none;display:grid;gap:7px}
-.act li{padding-left:20px;position:relative;font-size:15.5px}
-.act li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;border-radius:2px;background:var(--c,var(--teal));transform:rotate(45deg)}
-.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
-.facts div{border-radius:12px;padding:10px 12px}
-.facts b{display:block;font:700 clamp(19px,2vw,25px)/1.15 Outfit,sans-serif}
-.facts span{font-size:13px;opacity:.9}
-.two .facts b{font-size:clamp(16px,1.45vw,20px);overflow-wrap:anywhere}
-.res{align-self:flex-start;font-weight:600;border-radius:10px;padding:5px 12px;font-size:14px}
-.foot{margin-top:auto;font-size:14.5px;border-top:1px solid var(--line);padding-top:10px}
-@media(max-width:1000px){.two{grid-template-columns:1fr}}
-@media(max-width:640px){.act{padding:16px;gap:12px}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.docs{gap:6px;grid-template-columns:1fr 1fr}.docs button:first-child{grid-column:span 2}.docs button:first-child img{aspect-ratio:16/10}}
+.ta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.ta div{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--rose);border-radius:14px;padding:18px;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+.ta div:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgb(92 23 57/.12)}
+.ta b{display:block;color:var(--berry);font-size:16px;margin-top:4px}
+.ta span{font-size:13px;font-weight:700;color:var(--rose)}
+.ta p{margin:6px 0 0;font-size:14.5px;color:var(--soft)}
+@media(max-width:860px){.ta{grid-template-columns:1fr}}
 </style>
-<section id="experience"><div class="wrap">
-  <h2>Experience</h2>
-  <p class="lede">Applied research, field surveys, and a technology project, from data collection at sea to model training and laboratory analysis.</p>
-  <div class="list two" id="jobs"></div>
+<section id="research" style="background:var(--p1)"><div class="wrap">
+  <div class="sh rv"><div class="eyebrow" data-t="resE"></div><h2 data-t="resH"></h2></div>
+  <div class="rv"><div class="htabs" role="tablist" id="rtabs"></div><div id="rpane"></div></div>
 </div></section>
 
 <style>
-#research{background:var(--li-t)}
-.ta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:18px}
-.ta div{background:#fff;border-radius:16px;padding:18px;border:1px solid var(--line);position:relative;overflow:hidden}
-.ta div::before{content:"";position:absolute;inset:0 0 auto 0;height:5px;background:var(--c)}
-.ta .y{display:inline-block;font-weight:700;font-size:13px;padding:3px 10px;border-radius:99px;margin-bottom:8px}
-.ta h4{font-size:18px;margin-bottom:8px}
-.ta ul{margin:0;padding-left:18px;color:var(--soft);font-size:15px;display:grid;gap:5px}
-.sub2{font:600 22px Outfit,sans-serif;color:var(--purple);margin:30px 0 0}
-@media(max-width:900px){.ta{grid-template-columns:1fr}}
-</style>
-<section id="research"><div class="wrap">
-  <h2>Research &amp; Teaching</h2>
-  <p class="lede">Undergraduate thesis research and three teaching assistant roles in marine data, programming, and chemistry.</p>
-  <div class="list" id="thesis"></div>
-  <h3 class="sub2">Teaching assistant, IPB University</h3>
-  <div class="ta" id="ta"></div>
-</div></section>
-
-<style>
-#projects{background:linear-gradient(135deg,var(--navy),#273473 60%,var(--teal));color:#fff}
-#projects h2,#projects .sub3{color:#fff}
-#projects .lede{color:#d7dbef}
-.maps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
-.sub3{font:600 22px Outfit,sans-serif;margin:30px 0 14px}
-.app{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;background:#fff;color:var(--ink);border-radius:20px;padding:22px;align-items:center}
-.app button{all:unset;cursor:zoom-in;border-radius:14px;overflow:hidden;background:#eef0f6}
-.app button:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
-.app img{width:100%}
-.app h3{font-size:clamp(21px,2.2vw,26px)}
-.app .role{color:var(--purple);font-weight:600;margin:6px 0 14px}
-.app ul{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:7px}
-.app li{padding-left:20px;position:relative;font-size:15.5px}
-.app li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;border-radius:2px;background:var(--purple);transform:rotate(45deg)}
-.app .facts b{font-size:clamp(17px,1.6vw,22px);overflow-wrap:anywhere}
-@media(max-width:900px){.app{grid-template-columns:1fr;padding:16px}}
-.map{all:unset;cursor:zoom-in;background:#fff;border-radius:16px;padding:10px;display:flex;flex-direction:column;gap:8px;transition:transform .15s}
-.map:hover{transform:translateY(-3px)}
-.map:focus-visible{outline:3px solid var(--aqua);outline-offset:3px}
-.map img{width:100%;aspect-ratio:1.45;object-fit:contain;background:#fff;border-radius:8px}
-.map b{font:600 16px/1.3 Outfit,sans-serif;padding:0 4px;color:var(--navy)}
-.map span{color:var(--soft);font-size:13.5px;padding:0 4px 4px;margin-top:-4px}
-.map em{font-style:normal;align-self:flex-start;margin:0 4px;font-size:12px;font-weight:700;padding:2px 9px;border-radius:99px}
-@media(max-width:1100px){.maps{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:700px){.maps{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:520px){.maps{gap:10px}.map b{font-size:14.5px}.map span{font-size:12.5px}}
+#projects{background:linear-gradient(135deg,var(--berry),var(--berry2));color:#fff}
+#projects h2{color:#fff}#projects .sh p{color:#f6d3e0}#projects .eyebrow{color:#f7b6cc}
+#projects .htab{background:rgb(255 255 255/.08);border-color:rgb(255 255 255/.25);color:#fbdce7}
+#projects .htab[aria-selected=true]{background:#fff;color:var(--berry);border-color:#fff}
+.app{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:26px;background:var(--card);color:var(--ink);border-radius:18px;padding:22px;align-items:center}
+.app>button{all:unset;cursor:zoom-in;border-radius:12px;overflow:hidden}
+.app>button img{transition:transform .6s}.app>button:hover img{transform:scale(1.03)}
+.mapcar .track>button{flex-basis:calc((100% - 16px)/3);background:var(--card);padding:10px;cursor:zoom-in;display:flex;flex-direction:column;gap:6px}
+.mapcar .track img{aspect-ratio:1.4;object-fit:contain;background:#fff;border-radius:8px}
+.mapcar b{font-size:14.5px;color:var(--berry);line-height:1.3;padding:0 3px}
+.mapcar span{font-size:12.5px;color:var(--soft);padding:0 3px 3px}
+#projects .dots i{background:rgb(255 255 255/.3)}#projects .dots i.on{background:#fff}
+@media(max-width:900px){.app{grid-template-columns:1fr;padding:16px}.mapcar .track>button{flex-basis:80%}}
 </style>
 <section id="projects"><div class="wrap">
-  <h2>Projects</h2>
-  <p class="lede">A mobile app I designed for tracking daily habits, plus thematic maps built from satellite imagery, survey data, and field data.</p>
-  <div class="app" id="app"></div>
-  <h3 class="sub3">Mapping projects</h3>
-  <div class="maps" id="maps"></div>
+  <div class="sh rv"><div class="eyebrow" data-t="proE"></div><h2 data-t="proH"></h2><p data-t="proP"></p></div>
+  <div class="rv"><div class="htabs" role="tablist" id="ptabs"></div><div id="ppane"></div></div>
 </div></section>
 
-<section id="competitions" style="background:var(--pk-t)"><div class="wrap">
-  <h2>Competitions</h2>
-  <p class="lede">Team Manager for IPB University’s autonomous underwater vehicle (AUV) teams, reaching the finals at both the international and national level.</p>
-  <div class="list two" id="comps"></div>
+<section id="competitions" style="background:var(--p2)"><div class="wrap">
+  <div class="sh rv"><div class="eyebrow" data-t="comE"></div><h2 data-t="comH"></h2><p data-t="comP"></p></div>
+  <div class="rv"><div class="htabs" role="tablist" id="ctabs"></div><div id="cpane"></div></div>
 </div></section>
 
 <style>
-.orgs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px}
-.org{border:1px solid var(--line);border-left:5px solid var(--c);border-radius:14px;padding:14px 16px;background:#fff}
-.org h4{font-size:17px;margin-bottom:3px}
-.org .t{font-weight:600;font-size:13.5px;margin-bottom:6px;color:var(--c)}
-.org p{margin:0;color:var(--soft);font-size:15px}
-@media(max-width:900px){.orgs{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.orgs{grid-template-columns:1fr}}
+.acc{display:grid;gap:10px;margin-top:18px}
+.acc details{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:box-shadow .35s}
+.acc details[open]{box-shadow:0 10px 24px rgb(92 23 57/.1)}
+.acc summary{list-style:none;cursor:pointer;padding:14px 18px;display:flex;justify-content:space-between;gap:12px;align-items:center}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary b{color:var(--berry);font-size:15.5px}
+.acc summary span{display:block;font-size:13px;font-weight:600;color:var(--rose)}
+.acc summary i{font-style:normal;width:30px;height:30px;flex:none;border-radius:50%;display:grid;place-items:center;background:var(--p2);color:var(--berry);font-weight:700;transition:transform .4s cubic-bezier(.2,.7,.2,1),background .3s}
+.acc details[open] summary i{transform:rotate(90deg);background:var(--berry);color:#fff}
+.acc details p{margin:0;padding:0 18px 16px;font-size:14.5px;color:var(--soft);animation:fadeUp .45s}
+.acc2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media(max-width:760px){.acc2{grid-template-columns:1fr}}
 </style>
-<section id="organizations"><div class="wrap">
-  <h2>Organizations &amp; Committees</h2>
-  <p class="lede">Leadership in a marine conservation program, plus six roles in student organizations and committees.</p>
-  <div class="list" id="konsurv"></div>
-  <div class="orgs" id="orgs"></div>
+<section id="leadership" style="background:var(--p1)"><div class="wrap">
+  <div class="sh rv"><div class="eyebrow" data-t="leaE"></div><h2 data-t="leaH"></h2></div>
+  <div class="rv" id="konsurv"></div>
+  <div class="acc rv"><h3 style="font-size:18px;margin-top:10px" id="orgH"></h3><div class="acc2" id="orgs"></div></div>
 </div></section>
 
 <style>
-#certificates{background:var(--aq-t)}
-.certs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.cert{all:unset;cursor:zoom-in;background:#fff;border-radius:14px;padding:8px;display:flex;flex-direction:column;gap:8px;transition:transform .15s;border-bottom:4px solid var(--c)}
-.cert:hover{transform:translateY(-3px)}
-.cert:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
-.cert img{width:100%;aspect-ratio:3/2;object-fit:contain;background:#fff;border-radius:8px}
-.cert span{font-weight:600;font-size:14.5px;padding:0 6px 4px;color:var(--navy)}
-@media(max-width:900px){.certs{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.cert span{font-size:13.5px}}
-.lb{position:fixed;inset:0;z-index:50;background:rgb(26 38 86/.92);display:none;place-items:center;padding:20px}
-.lb.on{display:grid}
-.lb img{max-height:82vh;width:auto;max-width:min(100%,1100px);border-radius:12px;background:#fff}
-.lb p{color:#fff;text-align:center;font-weight:600;margin:14px 0 0}
-.lb button{position:absolute;top:14px;right:14px;width:48px;height:48px;border-radius:50%;border:0;background:var(--aqua);color:var(--navy);font-size:24px;cursor:pointer}
+#skills{background:var(--p3)}
+.flt{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.tools{display:flex;flex-wrap:wrap;gap:10px}
+.tools li{list-style:none;display:flex;align-items:center;gap:9px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:9px 13px;font-size:14.5px;font-weight:600;transition:opacity .4s,transform .4s cubic-bezier(.2,.7,.2,1),box-shadow .3s}
+.tools li:hover{transform:translateY(-3px);box-shadow:0 10px 20px rgb(92 23 57/.12)}
+.tools li.off{opacity:.18;transform:scale(.95)}
+.tools li img,.tools li i{width:24px;height:24px;object-fit:contain;flex:none}
+.tools li i{display:grid;place-items:center;border-radius:6px;background:var(--p2);color:var(--rose);font:800 9.5px "Plus Jakarta Sans",sans-serif;font-style:normal}
+.tools{padding:0;margin:0}
+</style>
+<section id="skills"><div class="wrap">
+  <div class="sh rv"><div class="eyebrow" data-t="skE"></div><h2 data-t="skH"></h2></div>
+  <div class="rv"><div class="flt htabs" role="tablist" id="sflt"></div><ul class="tools" id="tools"></ul></div>
+</div></section>
+
+<style>
+#certificates{background:var(--p2)}
+.certcar .track>button{flex-basis:calc((100% - 16px)/3);background:var(--card);padding:8px;display:flex;flex-direction:column;gap:8px}
+.certcar .track img{aspect-ratio:3/2;object-fit:contain;background:#fff;border-radius:8px}
+.certcar span{font-weight:600;font-size:14.5px;padding:0 6px 4px;color:var(--berry)}
+@media(max-width:820px){.certcar .track>button{flex-basis:78%}}
+.lb{position:fixed;inset:0;z-index:50;background:rgb(58 16 39/.92);display:grid;place-items:center;padding:20px 64px;opacity:0;pointer-events:none;transition:opacity .35s}
+.lb.on{opacity:1;pointer-events:auto}
+.lb figure{margin:0;transform:scale(.96);transition:transform .35s}
+.lb.on figure{transform:none}
+.lb img{max-height:80vh;width:auto;max-width:min(100%,1100px);border-radius:10px;background:#fff;margin:0 auto}
+.lb figcaption{color:#fff;text-align:center;font-weight:600;margin:12px 0 0}
+.lb .x{position:absolute;top:14px;right:14px;width:46px;height:46px;border-radius:50%;border:0;background:#fff;color:var(--berry);font-size:24px;cursor:pointer}
+.lb .arr{background:#fff}
+.lb .arr.l{left:14px}.lb .arr.r2{right:14px}
+@media(max-width:640px){.lb{padding:20px 12px}.lb .arr{top:auto;bottom:18px;transform:none}.lb .arr:hover{transform:scale(1.1)}}
 </style>
 <section id="certificates"><div class="wrap">
-  <h2>Certificates</h2>
-  <p class="lede">Training, competition, presentation, and academic achievement certificates. Select one to enlarge.</p>
-  <div class="certs" id="certs"></div>
+  <div class="sh rv"><div class="eyebrow" data-t="ceE"></div><h2 data-t="ceH"></h2><p data-t="ceP"></p></div>
+  <div class="car certcar rv" id="certs"></div>
 </div></section>
-<div class="lb" id="lb" role="dialog" aria-modal="true"><button id="lbx" aria-label="Close">×</button><div><img id="lbi" alt=""><p id="lbt"></p></div></div>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Image viewer"><button class="x" id="lbx" aria-label="Close">×</button><button class="arr l" id="lbp" aria-label="Previous">‹</button><figure><img id="lbi" alt=""><figcaption id="lbt"></figcaption></figure><button class="arr r2" id="lbn" aria-label="Next">›</button></div>
 
 <style>
-footer{background:radial-gradient(circle at 15% 80%,rgb(220 170 168/.3),transparent 45%),linear-gradient(135deg,var(--purple),var(--navy) 60%);color:#fff;overflow:hidden}
-footer .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px;align-items:end;padding-top:44px}
-footer .pic img{width:100%;max-width:440px;margin:0 auto}
+footer{background:radial-gradient(circle at 15% 85%,rgb(217 102 143/.35),transparent 45%),linear-gradient(135deg,var(--berry),var(--berry2) 60%,var(--rose));color:#fff;overflow:hidden}
+footer .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:40px;align-items:end;padding-top:44px}
+footer .pic img{width:100%;max-width:400px;margin:0 auto}
 footer .end{align-self:center;padding-bottom:44px}
-footer h2{font-size:clamp(46px,6.4vw,80px);font-weight:700;margin-bottom:12px;color:#fff}
-footer h2::after{background:linear-gradient(90deg,var(--aqua),var(--pink))}
-footer p{color:#dfe2f2;margin:0 0 22px;max-width:48ch}
+footer h2{color:#fff;font-size:clamp(40px,5.4vw,64px);font-weight:800;letter-spacing:-.02em;margin-bottom:10px}
+footer p{color:#f6d3e0;margin:0 0 22px;max-width:50ch}
 .ct{display:grid;gap:10px;max-width:520px}
-.ct a{display:flex;justify-content:space-between;gap:12px;align-items:center;min-height:56px;padding:0 20px;border-radius:14px;background:rgb(255 255 255/.1);border:1px solid rgb(255 255 255/.2);color:#fff;text-decoration:none;font-weight:600;font-size:16.5px}
-.ct a:hover{background:rgb(128 213 202/.2);border-color:var(--aqua)}
-.ct small{color:var(--aqua);font-weight:600;font-size:14px}
-.copy{text-align:center;color:#c9cde4;font-size:14px;padding:14px 0;border-top:1px solid rgb(255 255 255/.14)}
-@media(max-width:820px){footer .wrap{grid-template-columns:1fr;gap:20px;padding-top:40px}footer .end{padding-bottom:0}footer .pic{order:2}footer .pic img{max-width:300px}.ct{max-width:none}.ct a{min-height:52px;padding:0 16px;font-size:16px}}
+.ct a{display:flex;justify-content:space-between;gap:12px;align-items:center;min-height:54px;padding:0 18px;border-radius:12px;background:rgb(255 255 255/.1);border:1px solid rgb(255 255 255/.2);color:#fff;text-decoration:none;font-weight:600;transition:background .3s,transform .35s cubic-bezier(.2,.7,.2,1)}
+.ct a:hover{background:rgb(255 255 255/.2);transform:translateX(6px)}
+.ct small{color:#f7b6cc;font-weight:700;font-size:13px}
+.copy{text-align:center;color:#f3cfdc;font-size:13.5px;padding:14px 0;border-top:1px solid rgb(255 255 255/.14)}
+.totop{position:fixed;right:18px;bottom:18px;z-index:40;width:48px;height:48px;border-radius:50%;border:0;background:var(--berry);color:#fff;font-size:20px;cursor:pointer;box-shadow:0 8px 20px rgb(92 23 57/.35);opacity:0;transform:translateY(20px);transition:opacity .4s,transform .4s;pointer-events:none}
+.totop.show{opacity:1;transform:none;pointer-events:auto}
+.totop:hover{background:var(--rose)}
+@media(max-width:820px){footer .wrap{grid-template-columns:1fr;gap:18px;padding-top:40px}footer .end{padding-bottom:0}footer .pic{order:2}footer .pic img{max-width:280px}.ct{max-width:none}.ct a{overflow-wrap:anywhere}}
 </style>
 <footer id="contact">
   <div class="wrap">
-    <div class="pic"><img src="img/thanks.png" alt="Vania Zafira" loading="lazy"></div>
-    <div class="end">
-      <h2>Thank You</h2>
-      <p>Open to roles in hydrographic survey, marine data analysis, research assistance, and environmental consulting.</p>
+    <div class="pic rv"><img src="img/thanks.png" alt="Vania Zafira" loading="lazy"></div>
+    <div class="end rv">
+      <h2 data-t="thanks"></h2>
+      <p data-t="open"></p>
       <div class="ct">
-        <a href="mailto:vaniazafira45@gmail.com"><span>vaniazafira45@gmail.com</span><small>Email</small></a>
-        <a href="https://www.linkedin.com/in/vaniazafira/"><span>Vania Zafira</span><small>LinkedIn</small></a>
-        <a href="https://www.instagram.com/vaniaazrr/"><span>@vaniaazrr</span><small>Instagram</small></a>
+        <a href="mailto:vaniazafira45@gmail.com"><span>vaniazafira45@gmail.com</span><small>Email →</small></a>
+        <a href="https://www.linkedin.com/in/vaniazafira/"><span>Vania Zafira</span><small>LinkedIn →</small></a>
+        <a href="https://www.instagram.com/vaniaazrr/"><span>@vaniaazrr</span><small>Instagram →</small></a>
       </div>
     </div>
   </div>
   <div class="copy">© 2026 Vania Zafira · Jakarta, Indonesia</div>
 </footer>
-
+<button class="totop" id="totop" aria-label="Back to top">↑</button>
 <script>
 {
 const $=id=>document.getElementById(id);
-const tool=([n,f,c])=>`<li>${f?`<img src="img/logo/${f}" alt="" loading="lazy">`:`<i class="${c}">${n.slice(0,3).toUpperCase()}</i>`}${n}</li>`;
-$('tech').innerHTML=[['AutoCAD','autocad.svg'],['SketchUp','sketchup.svg'],['ArcGIS','arcgis.svg'],['QGIS','qgis.svg'],['CARIS HIPS & SIPS','caris.png'],['GLOBE','globe.png'],['Surfer','','k1'],['ODV','','k3'],['MATLAB','matlab.svg'],['Python','python.svg'],['Jupyter','jupyter.svg'],['Roboflow','roboflow.svg'],['Gradistat','excel.svg']].map(tool).join('');
-$('mgmt').innerHTML=[['Canva','canva.svg'],['Microsoft Word','word.svg'],['Excel','excel.svg'],['PowerPoint','powerpoint.svg'],['Notion','notion.svg'],['Google Calendar','gcal.svg'],['CapCut','capcut.png']].map(tool).join('');
+let lang='en';
+try{const s=localStorage.getItem('vz-lang');if(s==='en'||s==='id')lang=s;else if((navigator.language||'').startsWith('id'))lang='id'}catch(e){}
+const L=x=>typeof x==='string'?x:x[lang];
+const T={
+hello:{en:'Portfolio',id:'Portofolio'},
+role:{en:'Marine Science & Technology Graduate · Hydrographic Survey · Marine Data',id:'Lulusan Ilmu dan Teknologi Kelautan · Survei Hidrografi · Data Kelautan'},
+sum:{en:'IPB University graduate with hands-on experience in multibeam echosounder surveys, seabed sediment analysis, marine data processing with Python, AI object detection, and community-based coastal conservation.',id:'Lulusan IPB University yang berpengalaman dalam survei multibeam echosounder, analisis sedimen dasar laut, pengolahan data kelautan dengan Python, deteksi objek berbasis AI, dan konservasi pesisir berbasis masyarakat.'},
+cv:{en:'Download CV',id:'Unduh CV'},contact:{en:'Contact Me',id:'Hubungi Saya'},
+aboutE:{en:'About',id:'Tentang'},aboutH:{en:'About Me',id:'Tentang Saya'},
+about1:{en:'I am a Marine Science and Technology graduate from IPB University (GPA 3.60/4.00) with a strong interest in <b>hydroacoustics</b>, <b>oceanography</b>, <b>software development</b>, and <b>building construction design with AutoCAD</b>.',id:'Saya lulusan Ilmu dan Teknologi Kelautan IPB University (IPK 3,60/4,00) dengan minat pada bidang <b>hidroakustik</b>, <b>oseanografi</b>, <b>pengembangan perangkat lunak</b>, dan <b>desain konstruksi bangunan menggunakan AutoCAD</b>.'},
+about2:{en:'My experience covers <b>marine field surveys</b>, <b>MBES data processing</b>, <b>environmental data analysis</b>, and <b>team leadership</b>. For my thesis, I mapped seabed sediments around Nias Island by combining MBES backscatter with laboratory grain-size data.',id:'Pengalaman saya mencakup <b>survei lapangan kelautan</b>, <b>pengolahan data MBES</b>, <b>analisis data lingkungan</b>, dan <b>kepemimpinan tim</b>. Dalam skripsi, saya memetakan sedimen dasar laut di sekitar Pulau Nias dengan menggabungkan data backscatter MBES dan data ukuran butir dari laboratorium.'},
+eduE:{en:'Education',id:'Pendidikan'},eduH:{en:'Education',id:'Riwayat Pendidikan'},
+deg:{en:'B.Sc. in Marine Science and Technology',id:'S1 Ilmu dan Teknologi Kelautan'},sma:{en:'Science Track',id:'Jurusan MIPA'},
+expE:{en:'Experience',id:'Pengalaman'},expH:{en:'Work & Research Experience',id:'Pengalaman Kerja & Riset'},expP:{en:'Field surveys, laboratory research, an AI project, and professional certification.',id:'Survei lapangan, riset laboratorium, proyek AI, dan sertifikasi profesi.'},
+resE:{en:'Research',id:'Riset'},resH:{en:'Thesis & Teaching',id:'Skripsi & Asisten Praktikum'},taH:{en:'Teaching assistant, IPB University',id:'Asisten praktikum, IPB University'},
+proE:{en:'Projects',id:'Proyek'},proH:{en:'Projects',id:'Proyek'},proP:{en:'A mobile app I designed and thematic maps built from satellite imagery, survey data, and field data.',id:'Aplikasi seluler yang saya rancang dan peta tematik dari citra satelit, data survei, dan data lapangan.'},mapH:{en:'Mapping projects',id:'Proyek pemetaan'},
+comE:{en:'Competitions',id:'Kompetisi'},comH:{en:'Underwater Robotics',id:'Robot Bawah Air'},comP:{en:'Team Manager of IPB University’s autonomous underwater vehicle (AUV) teams, reaching the finals at both international and national level.',id:'Team Manager tim robot bawah air otonom (AUV) IPB University yang berhasil masuk final di tingkat internasional dan nasional.'},
+leaE:{en:'Leadership',id:'Kepemimpinan'},leaH:{en:'Leadership & Organizations',id:'Kepemimpinan & Organisasi'},
+skE:{en:'Skills',id:'Keahlian'},skH:{en:'Skills & Tools',id:'Keahlian & Perangkat'},
+ceE:{en:'Certificates',id:'Sertifikat'},ceH:{en:'Certificates & Awards',id:'Sertifikat & Penghargaan'},ceP:{en:'Select a certificate to enlarge it.',id:'Klik sertifikat untuk memperbesar.'},
+thanks:{en:'Thank You',id:'Terima Kasih'},
+open:{en:'Open to roles in hydrographic survey, marine data analysis, research, and environmental consulting.',id:'Terbuka untuk peluang di bidang survei hidrografi, analisis data kelautan, riset, dan konsultan lingkungan.'}
+};
+const NAV=[['about',{en:'About',id:'Tentang'}],['experience',{en:'Experience',id:'Pengalaman'}],['research',{en:'Research',id:'Riset'}],['projects',{en:'Projects',id:'Proyek'}],['competitions',{en:'Competitions',id:'Kompetisi'}],['leadership',{en:'Leadership',id:'Organisasi'}],['skills',{en:'Skills',id:'Keahlian'}],['certificates',{en:'Certificates',id:'Sertifikat'}],['contact',{en:'Contact',id:'Kontak'}]];
+const KPI=[['3.60',{en:'GPA out of 4.00',id:'IPK dari 4,00'}],['2',{en:'Robotics competition finals',id:'Final kompetisi robot'}],['3',{en:'Teaching assistant roles',id:'Peran asisten praktikum'}],['2,500',{en:'Mangrove seedlings planted',id:'Bibit mangrove ditanam'}]];
+const SOFT=[{en:'Communication',id:'Komunikasi'},{en:'Adaptability',id:'Adaptasi'},{en:'Problem solving',id:'Pemecahan masalah'},{en:'Time management',id:'Manajemen waktu'},{en:'Team leadership',id:'Kepemimpinan tim'}];
 
-const K={Project:'k3',Research:'k2',Certification:'k4',International:'k6',National:'k2',Thesis:'k3'};
-const card=a=>`<article class="act" style="--c:${a.c}">
- <div><div class="meta"><span class="tag ${K[a.tag]||'k5'}">${a.tag}</span><span class="when">${a.when}</span></div>
- <h3>${a.title}</h3><div class="role">${a.role}</div></div>
- ${a.res?`<span class="res k1">${a.res}</span>`:''}
- <div class="docs">${a.img.map(i=>`<button data-src="img/${i[0]}.jpg" data-cap="${i[1]}"><img src="img/${i[0]}.jpg" alt="${i[1]}" loading="lazy"></button>`).join('')}</div>
- ${a.facts?`<div class="facts">${a.facts.map((f,n)=>`<div class="${['k1','k5','k3','k2'][n]}"><b>${f[0]}</b><span>${f[1]}</span></div>`).join('')}</div>`:''}
- <ul>${a.pts.map(p=>`<li>${p}</li>`).join('')}</ul>
- ${a.url?`<div class="foot"><a href="${a.url}">${a.url.replace(/^https?:\/\/(www\.)?/,'').replace(/\/$/,'')}</a></div>`:''}
-</article>`;
-
-const jobs=[
- {c:'var(--purple)',title:'ai-KAN (formerly e-KAN) — IPB University × PRIME STeP',tag:'Project',when:'2026',role:'AI Team — smart device for measuring fish length and weight',
-  img:[['aikan1','ai-KAN prototype during a pond trial at FPIK IPB'],['aikan2','The ai-KAN team at PPN Palabuhanratu'],['aikan3','ai-KAN field test at a fishing port']],
-  facts:[['1,437','labeled images'],['YOLOv11','detection model'],['2 units','Mono & Stereo'],['2 field tests','Jakarta & Palabuhanratu']],
-  pts:['Labeled an image dataset of fish and non-fish objects to train automated fish detection.','Trained a YOLOv11 model deployed on a Raspberry Pi inside the device.','Supported two device versions: ai-KAN Mono for fish auction halls and ai-KAN Stereo for dockside unloading.','Took part in pond trials at FPIK IPB, the first field test at PPS Nizam Zachman Jakarta, and the second field test at PPN Palabuhanratu.']},
- {c:'var(--teal)',title:'Indonesian Navy Hydro-Oceanographic Center (Pushidrosal)',tag:'Research',when:'Nov 2025 – Jun 2026',role:'Bathymetric and hydroacoustic survey',
-  img:[['pushidros1','Multibeam echosounder backscatter data'],['pushidros2','Onboard during the survey'],['pushidros3','Multibeam echosounder equipment']],
-  facts:[['MBES','multibeam echosounder'],['2 sites','Nias & Jakarta Bay'],['CARIS 11.3','HIPS and SIPS'],['GLOBE','backscatter processing']],
-  pts:['Acquired bathymetry and backscatter data using a multibeam echosounder on survey vessels.','Processed multibeam survey data in CARIS HIPS and SIPS 11.3 and GLOBE.','Analyzed bathymetry and backscatter results for the waters of Nias Island, North Sumatra, and Jakarta Bay.']},
- {c:'var(--mauve)',title:'National Research and Innovation Agency (BRIN), Bandung',tag:'Research',when:'Mar – May 2026',role:'Seabed sediment grain-size analysis',
-  img:[['brin1','BRIN sediment analysis laboratory'],['brin2','Seabed sediment samples'],['brin3','Preparing sediment samples']],
-  facts:[['Mastersizer','2000 laser analyzer'],['GRADISTAT','sediment statistics'],['Folk & Ward','classification'],['Lab','sample preparation']],
-  pts:['Prepared seabed sediment samples for laboratory analysis.','Measured grain size using a Mastersizer 2000.','Classified sediment types and computed grain-size statistics using GRADISTAT.','Produced Folk & Ward classification triangles to characterize seabed sediments.']},
- {c:'var(--navy)',title:'Jakarta Pusat Regional Vocational Training Center (PPKD)',tag:'Certification',when:'Jul – Sep 2026',role:'Building Construction Drawing with AutoCAD',
-  img:[['ppkd1','BNSP competency certificate — CAD Operations'],['ppkd2','AutoCAD construction drawings'],['ppkd3','Training participants at PPKD Jakarta Pusat']],
-  facts:[['240 hrs','training'],['45 days','technical drawing'],['BNSP','CAD Operations certified'],['SketchUp','3D basics']],
-  pts:['Completed 240 hours (45 working days) of technical drawing training.','Passed the AutoCAD practical competency test and written exam, earning a BNSP certificate in CAD Operations.','Produced building construction drawings and learned the fundamentals of SketchUp.']}
+const JOBS=[
+ {d:'2026',tag:{en:'Project',id:'Proyek'},pc:'n',t:'ai-KAN',o:{en:'PRIME STeP Program, IPB University · AI Team',id:'Program PRIME STeP, IPB University · Tim AI'},
+  chips:['1,437 images','YOLOv11','Raspberry Pi','2 field tests'],
+  img:[['aikan1',{en:'ai-KAN prototype during a pond trial at FPIK IPB',id:'Prototipe ai-KAN saat uji coba di kolam FPIK IPB'}],['aikan2',{en:'The ai-KAN team at PPN Palabuhanratu',id:'Tim ai-KAN di PPN Palabuhanratu'}],['aikan3',{en:'ai-KAN field test at a fishing port',id:'Uji lapang ai-KAN di pelabuhan perikanan'}]],
+  pts:[{en:'Built and labeled a dataset of 1,437 fish and non-fish images for a smart device that measures fish length and weight.',id:'Menyusun dan melabeli dataset 1.437 gambar ikan dan non-ikan untuk alat cerdas pengukur panjang dan bobot ikan.'},{en:'Trained a YOLOv11 object detection model in Python, deployed on a Raspberry Pi.',id:'Melatih model deteksi objek YOLOv11 dengan Python yang dijalankan pada Raspberry Pi.'},{en:'Supported two versions of the device: ai-KAN Mono for fish auction halls and ai-KAN Stereo for dockside unloading.',id:'Mendukung dua versi alat: ai-KAN Mono untuk tempat pelelangan ikan dan ai-KAN Stereo untuk pembongkaran di dermaga.'},{en:'Took part in a pond trial at FPIK IPB and field tests at PPS Nizam Zachman Jakarta and PPN Palabuhanratu.',id:'Terlibat dalam uji coba di kolam FPIK IPB serta uji lapang di PPS Nizam Zachman Jakarta dan PPN Palabuhanratu.'}]},
+ {d:{en:'Nov 2025 – Jun 2026',id:'Nov 2025 – Jun 2026'},tag:{en:'Research',id:'Riset'},pc:'',t:{en:'Indonesian Navy Hydro-Oceanographic Center (Pushidrosal)',id:'Pusat Hidro-Oseanografi TNI Angkatan Laut (Pushidrosal)'},o:{en:'Bathymetric and hydroacoustic survey',id:'Survei batimetri dan hidroakustik'},
+  chips:['MBES','CARIS HIPS & SIPS 11.3','GLOBE','Side scan sonar'],
+  img:[['pushidros1',{en:'Multibeam backscatter data',id:'Data backscatter multibeam'}],['pushidros2',{en:'On board during the survey',id:'Di atas kapal saat survei'}],['pushidros3',{en:'Multibeam echosounder equipment',id:'Perangkat multibeam echosounder'}]],
+  pts:[{en:'Acquired bathymetry and backscatter data with a multibeam echosounder and collected sediment samples with a grab sampler.',id:'Mengakuisisi data batimetri dan backscatter dengan multibeam echosounder serta mengambil sampel sedimen dengan grab sampler.'},{en:'Processed multibeam survey data in CARIS HIPS and SIPS 11.3 and GLOBE.',id:'Mengolah data survei multibeam menggunakan CARIS HIPS and SIPS 11.3 dan GLOBE.'},{en:'Analyzed bathymetry and backscatter for the waters of Nias Island, North Sumatra, and Jakarta Bay.',id:'Menganalisis batimetri dan backscatter di perairan Pulau Nias, Sumatera Utara, dan Teluk Jakarta.'},{en:'Learned to operate a magnetometer, side scan sonar, single beam echosounder, and GPS.',id:'Mempelajari pengoperasian magnetometer, side scan sonar, single beam echosounder, dan GPS.'}]},
+ {d:{en:'Mar – May 2026',id:'Mar – Mei 2026'},tag:{en:'Research',id:'Riset'},pc:'',t:{en:'National Research and Innovation Agency (BRIN), Bandung',id:'Badan Riset dan Inovasi Nasional (BRIN), Bandung'},o:{en:'Seabed sediment grain-size analysis',id:'Analisis ukuran butir sedimen dasar laut'},
+  chips:['Mastersizer 2000','GRADISTAT','Folk & Ward'],
+  img:[['brin1',{en:'BRIN sediment laboratory',id:'Laboratorium sedimen BRIN'}],['brin2',{en:'Seabed sediment samples',id:'Sampel sedimen dasar laut'}],['brin3',{en:'Preparing sediment samples',id:'Preparasi sampel sedimen'}]],
+  pts:[{en:'Prepared and analyzed 12 push-core sediment samples from the waters of Nias Island.',id:'Melakukan preparasi dan analisis 12 sampel sedimen hasil push coring dari perairan Pulau Nias.'},{en:'Measured grain-size distribution with a Mastersizer 2000 and processed the results in GRADISTAT.',id:'Mengukur distribusi ukuran butir dengan Mastersizer 2000 dan mengolah hasilnya di GRADISTAT.'},{en:'Classified sediment types using Folk & Ward classification triangles.',id:'Mengklasifikasikan jenis sedimen menggunakan segitiga klasifikasi Folk & Ward.'}]},
+ {d:{en:'Jul – Sep 2026',id:'Jul – Sep 2026'},tag:{en:'Certification',id:'Sertifikasi'},pc:'r',t:{en:'Jakarta Pusat Regional Vocational Training Center (PPKD)',id:'Pusat Pelatihan Kerja Daerah (PPKD) Jakarta Pusat'},o:{en:'Building construction drawing with AutoCAD',id:'Gambar konstruksi bangunan dengan AutoCAD'},
+  chips:[{en:'240 hours',id:'240 jam'},{en:'BNSP certified',id:'Sertifikat BNSP'},'SketchUp'],
+  img:[['ppkd1',{en:'BNSP competency certificate – CAD Operations',id:'Sertifikat kompetensi BNSP – Pengoperasian CAD'}],['ppkd2',{en:'AutoCAD construction drawings',id:'Gambar konstruksi AutoCAD'}],['ppkd3',{en:'Training participants at PPKD Jakarta Pusat',id:'Peserta pelatihan PPKD Jakarta Pusat'}]],
+  pts:[{en:'Completed 240 hours (45 working days) of technical drawing training.',id:'Menyelesaikan pelatihan gambar teknik selama 240 jam (45 hari kerja).'},{en:'Passed the AutoCAD practical test and written exam, earning a BNSP certificate in CAD Operations.',id:'Lulus uji praktik AutoCAD dan ujian tertulis serta memperoleh sertifikat BNSP Pengoperasian CAD.'},{en:'Learned the fundamentals of SketchUp for 3D modeling.',id:'Mempelajari dasar-dasar SketchUp untuk pemodelan 3D.'}]}
 ];
-$('jobs').innerHTML=jobs.map(card).join('');
+const THESIS={tag:{en:'Thesis',id:'Skripsi'},pc:'n',t:{en:'Seabed Sediment Mapping Using Multibeam Echosounder and Sediment Validation Data',id:'Pemetaan Sedimen Dasar Laut Menggunakan Data Multibeam Echosounder dan Data Validasi Sedimen'},o:{en:'Undergraduate thesis · Nias Island waters, North Sumatra · 2026',id:'Skripsi S1 · Perairan Pulau Nias, Sumatera Utara · 2026'},
+ img:[['peta/nias-mbes',{en:'MBES survey lines and sediment sampling points, Nias Island',id:'Lajur survei MBES dan titik sampel sedimen, Pulau Nias'}],['pushidros1',{en:'Multibeam backscatter data',id:'Data backscatter multibeam'}],['brin2',{en:'Sediment samples for validation',id:'Sampel sedimen untuk validasi'}]],
+ pts:[{en:'Processed MBES bathymetry and backscatter data to map seabed sediments.',id:'Mengolah data batimetri dan backscatter MBES untuk memetakan sedimen dasar laut.'},{en:'Validated acoustic results with laboratory grain-size analysis of sediment samples.',id:'Memvalidasi hasil akustik dengan analisis ukuran butir sampel sedimen di laboratorium.'},{en:'Applied statistical analysis to relate backscatter strength to sediment grain size.',id:'Menerapkan analisis statistik untuk mengaitkan nilai backscatter dengan ukuran butir sedimen.'}]};
+const TA=[['2025',{en:'Marine Data Analysis and Numerical Methods',id:'Analisis Data Kelautan dan Metode Numerik'},{en:'Prepared materials, exercises, and assessments; guided students in applying numerical methods to marine data.',id:'Menyiapkan materi, latihan, dan penilaian; membimbing mahasiswa menerapkan metode numerik pada data kelautan.'}],['2024',{en:'Ocean Big Data',id:'Ocean Big Data'},{en:'Taught Python fundamentals for processing large marine datasets.',id:'Mengajarkan dasar Python untuk mengolah data kelautan berskala besar.'}],['2024',{en:'General Chemistry',id:'Kimia Umum'},{en:'Ran lab sessions and guided students through experiments and data interpretation.',id:'Memandu praktikum laboratorium, percobaan, dan interpretasi data.'}]];
 
-$('thesis').innerHTML=card({c:'var(--purple)',title:'Seabed Sediment Mapping Using Multibeam Echosounder and Sediment Validation Data',tag:'Thesis',when:'2026',role:'Undergraduate thesis · Nias Island waters, North Sumatra',
-  img:[['peta/nias-mbes','MBES survey lines and sediment sampling points, Nias Island'],['pushidros1','Multibeam backscatter data'],['brin2','Sediment samples for grain-size validation']],
-  pts:['Processed and analyzed multibeam echosounder (MBES) bathymetry and backscatter data for seabed sediment mapping.','Conducted laboratory grain-size analysis to characterize seabed sediment properties.','Integrated acoustic backscatter with sediment validation data to examine how seabed characteristics shape acoustic response.','Applied quantitative and statistical analysis to evaluate the relationship between backscatter and sediment grain size.']});
+const MAPS=[['nias-mbes',{en:'MBES Survey Lines & Sediment Sampling Points',id:'Lajur Survei MBES & Titik Sampel Sedimen'},{en:'Nias Island · thesis data',id:'Pulau Nias · data skripsi'}],['halsel-klorofil',{en:'Chlorophyll-a Map',id:'Peta Klorofil-a'},{en:'South Halmahera',id:'Halmahera Selatan'}],['halut-spl',{en:'Sea Surface Temperature Map',id:'Peta Suhu Permukaan Laut'},{en:'North Halmahera',id:'Halmahera Utara'}],['seribu-karang',{en:'Live Coral Map',id:'Peta Karang Hidup'},{en:'Kelapa & Harapan Islands, Thousand Islands',id:'Pulau Kelapa & Harapan, Kepulauan Seribu'}],['lokasi-magang',{en:'Internship Location Map',id:'Peta Lokasi Magang'},{en:'Google Earth Pro',id:'Google Earth Pro'}]];
+const APP={t:{en:'Daily Habit Tracker App',id:'Aplikasi Pelacak Kebiasaan Harian'},o:{en:'Personal project · mobile app design',id:'Proyek pribadi · desain aplikasi seluler'},
+ pts:[{en:'Home dashboard with daily progress and today’s routines.',id:'Beranda dengan progres harian dan rutinitas hari ini.'},{en:'Routine checklists for morning, afternoon, and evening, with a completion rate and streak.',id:'Checklist rutinitas pagi, siang, dan malam, lengkap dengan persentase dan streak.'},{en:'Worship tracker with location-based prayer times and a daily reflection.',id:'Pelacak ibadah dengan jadwal salat sesuai lokasi dan refleksi harian.'},{en:'Health tracker for exercise, water intake, fruit and vegetables, and vitamins.',id:'Pelacak kesehatan untuk olahraga, asupan air, buah dan sayur, serta vitamin.'},{en:'Finance tracker with savings goals, a monthly expense chart, and voice-recorded transactions.',id:'Pelacak keuangan dengan target tabungan, grafik pengeluaran bulanan, dan pencatatan transaksi lewat suara.'},{en:'Reminder settings for prayers, exercise, water, vitamins, and routines.',id:'Pengaturan pengingat untuk salat, olahraga, minum air, vitamin, dan rutinitas.'}]};
 
-const ta=[
- ['var(--teal)','k2','2025','Marine Data Analysis and Numerical Methods',['Assisted in delivering course learning activities.','Prepared learning materials, exercises, and assessments.','Helped students apply analytical and numerical methods to marine data.']],
- ['var(--purple)','k3','2024','Ocean Big Data',['Taught Python fundamentals for marine data processing.','Guided students in handling large-scale marine datasets with Python.','Supported basic programming skills for data analysis workflows.']],
- ['var(--mauve)','k4','2024','General Chemistry',['Ran laboratory sessions and guided students through experiments.','Helped with data collection and interpretation of results.','Supported lab preparation and safe, standard procedures.']]
+const COMPS=[
+ {tag:{en:'International',id:'Internasional'},pc:'n',t:'Singapore AUV Challenge (SAUVC) 2024',o:{en:'Team N5 AUV, IPB University · Team Manager · Nov 2023 – Apr 2024',id:'Tim N5 AUV, IPB University · Team Manager · Nov 2023 – Apr 2024'},res:{en:'Finalist · Singapore, April 2024',id:'Finalis · Singapura, April 2024'},url:'https://sauvc.org/',
+  img:[['sauvc1',{en:'Team IPB at SAUVC',id:'Tim IPB di SAUVC'}],['sauvc2',{en:'Singapore',id:'Singapura'}],['sauvc3',{en:'The team with the AUV',id:'Tim bersama robot AUV'}]],
+  pts:[{en:'Coordinated the electronics, mechanical, and programming divisions in developing an autonomous underwater vehicle.',id:'Mengoordinasikan divisi elektronika, mekanika, dan pemrograman dalam pengembangan robot bawah air otonom.'},{en:'Handled all paperwork and logistics, from passports and permits to pool-testing schedules.',id:'Mengurus seluruh administrasi dan logistik, mulai dari paspor dan perizinan hingga jadwal uji coba di kolam.'}]},
+ {tag:{en:'National',id:'Nasional'},pc:'',t:{en:'Indonesian Underwater Robot Contest (KRBAI) 2024',id:'Kontes Robot Bawah Air Indonesia (KRBAI) 2024'},o:{en:'Team N4-AUV, IPB University · Team Manager · Feb – Jul 2024',id:'Tim N4-AUV, IPB University · Team Manager · Feb – Jul 2024'},res:{en:'Finalist · Top 6 nationally',id:'Finalis · 6 besar nasional'},url:'https://www.ums.ac.id/kri2024',
+  img:[['kri1',{en:'Team IPB at KRBAI',id:'Tim IPB di KRBAI'}],['kri2',{en:'Pool testing',id:'Uji coba di kolam'}],['kri3',{en:'Preparing the robot',id:'Persiapan robot'}]],
+  pts:[{en:'Managed the team’s workflow and timeline, from robot development and pool testing to competition day.',id:'Mengatur alur kerja dan timeline tim, dari pengembangan robot dan uji coba di kolam hingga hari perlombaan.'},{en:'Handled registration, permits, and travel logistics to Universitas Muhammadiyah Surakarta.',id:'Mengurus pendaftaran, perizinan, dan logistik keberangkatan ke Universitas Muhammadiyah Surakarta.'}]}
 ];
-$('ta').innerHTML=ta.map(t=>`<div style="--c:${t[0]}"><span class="y ${t[1]}">${t[2]}</span><h4>${t[3]}</h4><ul>${t[4].map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+const KONSURV={tag:{en:'Leadership',id:'Kepemimpinan'},pc:'r',t:{en:'Project Leader, KONSURV 2024',id:'Ketua Pelaksana KONSURV 2024'},o:{en:'HIMITEKA IPB · Marine conservation and field survey program · Feb – Dec 2024',id:'HIMITEKA IPB · Program konservasi dan survei lapang kelautan · Feb – Des 2024'},
+ chips:[{en:'49 committee members',id:'49 panitia'},{en:'2,500 mangrove seedlings',id:'2.500 bibit mangrove'},{en:'10 high schools',id:'10 SMA'},{en:'Presented at ISOI',id:'Presentasi di ISOI'}],
+ img:[['konsurv1',{en:'Presenting the results at the ISOI Annual Scientific Meeting 2024',id:'Presentasi hasil di Pertemuan Ilmiah Tahunan ISOI 2024'}],['konsurv2',{en:'Planting mangroves in Mundu Pesisir',id:'Penanaman mangrove di Mundu Pesisir'}],['konsurv3',{en:'KONSURV 2024 activities',id:'Kegiatan KONSURV 2024'}]],
+ pts:[{en:'Led a program combining mangrove rehabilitation, a beach clean-up, environmental campaigns, and community engagement in Mundu Pesisir Village, Cirebon.',id:'Memimpin program rehabilitasi mangrove, aksi bersih pantai, kampanye lingkungan, dan pemberdayaan masyarakat di Desa Mundu Pesisir, Cirebon.'},{en:'Partnered with Mustela Indonesia to plant 2,500 mangrove seedlings with local government, lecturers, residents, and students from 10 high schools.',id:'Bermitra dengan Mustela Indonesia menanam 2.500 bibit mangrove bersama pemerintah daerah, dosen, warga, dan siswa dari 10 SMA.'},{en:'Coordinated post-planting monitoring, then wrote a paper on the results and presented it at ISOI.',id:'Mengoordinasikan pemantauan pascatanam, lalu menyusun jurnal hasilnya dan mempresentasikannya di ISOI.'}]};
+const ORGS=[['MITR FPIK IPB',{en:'External Relations · Jul 2024 – Jul 2025',id:'Divisi Eksternal · Jul 2024 – Jul 2025'},{en:'Sought collaboration partners in robotics and marine instrumentation.',id:'Mencari mitra kerja sama di bidang robotika dan instrumentasi kelautan.'}],['PJK C-DAY 2024',{en:'Group Mentor · Jul – Aug 2024',id:'Penanggung Jawab Kelompok · Jul – Agu 2024'},{en:'Mentored new students during faculty orientation.',id:'Mendampingi mahasiswa baru selama ospek fakultas.'}],['Panti Goceng',{en:'Treasurer, Public Relations · Oct 2022 – Feb 2023',id:'Bendahara, Public Relations · Okt 2022 – Feb 2023'},{en:'Managed division finances and built ties with orphanages in Bogor.',id:'Mengelola keuangan divisi dan menjalin relasi dengan panti asuhan di Bogor.'}],['BEM KM IPB',{en:'Social & Political Affairs · Oct – Dec 2022',id:'Sosial Politik · Okt – Des 2022'},{en:'Advocated for agricultural policy on National Farmers’ Day.',id:'Menyuarakan kebijakan pertanian pada Hari Tani Nasional.'}],['Passion × FESMA IPB',{en:'Events Division · Oct – Dec 2022',id:'Divisi Acara · Okt – Des 2022'},{en:'Planned and coordinated events to keep them on schedule.',id:'Mengatur dan mengoordinasikan acara agar berjalan sesuai rencana.'}],['Jakarta Community',{en:'Public Relations · Aug 2022 – Aug 2023',id:'Divisi Humas · Agu 2022 – Agu 2023'},{en:'Built relationships with communities outside Jakarta, alumni, and new students.',id:'Menjalin relasi dengan komunitas di luar Jakarta, alumni, dan mahasiswa baru.'}]];
 
-const maps=[
- ['nias-mbes','MBES Survey Lines and Sediment Sampling Points','Nias Island waters, North Sumatra · thesis data','Seabed','k3'],
- ['halsel-klorofil','Chlorophyll-a Map','South Halmahera','Ocean color','k2'],
- ['halut-spl','Sea Surface Temperature Map','North Halmahera','Ocean temperature','k4'],
- ['seribu-karang','Live Coral Map','Kelapa and Harapan Islands, Thousand Islands · Sentinel-2A imagery','Coral habitat','k5'],
- ['lokasi-magang','Internship Location Map','Source: Google Earth Pro','Location','k6']
-];
-$('maps').innerHTML=maps.map(m=>`<button class="map" data-src="img/peta/${m[0]}.jpg" data-cap="${m[1]} — ${m[2]}"><img src="img/peta/${m[0]}.jpg" alt="${m[1]}" loading="lazy"><em class="${m[4]}">${m[3]}</em><b>${m[1]}</b><span>${m[2]}</span></button>`).join('');
+const SK=[[{en:'Survey & hydrographic data',id:'Survei & data hidrografi'},[['CARIS HIPS & SIPS','caris.png'],['GLOBE','globe.png'],['MBES',''],['Side scan sonar','']]],
+ [{en:'GIS & mapping',id:'SIG & pemetaan'},[['ArcGIS','arcgis.svg'],['QGIS','qgis.svg'],['Surfer',''],['ODV','']]],
+ [{en:'Programming & data analysis',id:'Pemrograman & analisis data'},[['Python','python.svg'],['Jupyter','jupyter.svg'],['MATLAB','matlab.svg'],['Roboflow','roboflow.svg'],['Gradistat','excel.svg']]],
+ [{en:'Technical drawing',id:'Gambar teknik'},[['AutoCAD','autocad.svg'],['SketchUp','sketchup.svg']]],
+ [{en:'Office & productivity',id:'Perkantoran & produktivitas'},[['Word','word.svg'],['Excel','excel.svg'],['PowerPoint','powerpoint.svg'],['Notion','notion.svg'],['Google Calendar','gcal.svg']]],
+ [{en:'Design & content',id:'Desain & konten'},[['Canva','canva.svg'],['CapCut','capcut.png']]]];
+const CERTS=[['c-ppkd',{en:'BNSP – CAD Operations, PPKD Jakarta Pusat',id:'BNSP – Pengoperasian CAD, PPKD Jakarta Pusat'}],['c-isoi',{en:'Presenter, ISOI Annual Scientific Meeting 2024',id:'Pemakalah, PIT ISOI 2024'}],['c-kri',{en:'Finalist, Indonesian Robot Contest 2024',id:'Finalis, Kontes Robot Indonesia 2024'}],['c-sauvc',{en:'Singapore AUV Challenge 2024',id:'Singapore AUV Challenge 2024'}],['c-poster',{en:'Favorite Poster Award',id:'Juara Favorit Poster'}],['c-olimpiade',{en:'National Geography Olympiad',id:'Olimpiade Geografi Nasional'}],['c-siswi',{en:'Outstanding Student Award',id:'Siswi Berprestasi'}],['c-7habits',{en:'7 Habits Training',id:'Pelatihan 7 Habits'}],['c-dugen',{en:'Speaker, Duta Genre',id:'Pembicara, Duta Genre'}]];
 
-$('app').innerHTML=`<button data-src="img/app-habit.jpg" data-cap="Daily habit tracker app — 7 screens"><img src="img/app-habit.jpg" alt="Seven screens of a daily habit tracker app" loading="lazy"></button>
-<div><div class="meta"><span class="tag k3">App design</span><span class="when">Personal project</span></div>
-<h3>Daily Habit Tracker App</h3><div class="role">Routines, worship, health, and personal finance in one app</div>
-<div class="facts"><div class="k1"><b>7</b><span>app screens</span></div><div class="k5"><b>4</b><span>trackers</span></div><div class="k3"><b>Voice</b><span>transaction input</span></div><div class="k2"><b>Reminders</b><span>daily alerts</span></div></div>
-<ul><li>Home dashboard with daily progress, today’s routines, and a motivational quote.</li><li>Routine checklists grouped into morning, afternoon, and evening, with a completion rate and streak.</li><li>Worship tracker with location-based prayer times, a worship checklist, and a daily reflection.</li><li>Health tracker for exercise, water intake targets, fruit and vegetable intake, and vitamins.</li><li>Finance tracker with balance, savings target, and a monthly expense chart; transactions can be recorded by voice and filled into a form automatically.</li><li>Reminder settings for prayers, exercise, drinking water, vitamins, and daily routines.</li></ul></div>`;
+let secs=[];
+const UI={orgs:{en:'Other organizations',id:'Organisasi lainnya'},all:{en:'All',id:'Semua'},thesis:{en:'Thesis',id:'Skripsi'},teach:{en:'Teaching Assistant',id:'Asisten Praktikum'},app:{en:'Mobile App',id:'Aplikasi Seluler'},maps:{en:'Maps',id:'Peta'},appTag:{en:'App design',id:'Desain aplikasi'}};
+const st={job:0,res:0,pro:0,com:0,sk:-1};
+let gallery=[],gi=0;
 
-const comps=[
- {c:'var(--navy)',title:'Singapore AUV Challenge (SAUVC) 2024',tag:'International',when:'Nov 2023 – Apr 2024',role:'Team N5 AUV, IPB University · Team Manager',url:'https://sauvc.org/',res:'Finalist · Singapore, April 2024',
-  img:[['sauvc1','Team IPB at the Singapore AUV Challenge'],['sauvc2','Singapore'],['sauvc3','The team with the AUV']],
-  pts:['Coordinated the team and assigned tasks across the electronics, mechanical, and programming divisions to develop an autonomous underwater vehicle.','Handled all competition paperwork and logistics, from passports and permits to pool-testing schedules.','Represented IPB University alongside other Indonesian teams at an international marine robotics competition.']},
- {c:'var(--teal)',title:'Indonesian Underwater Robot Contest (KRBAI) 2024',tag:'National',when:'Feb – Jul 2024',role:'Team N4-AUV, IPB University · Team Manager',url:'https://www.ums.ac.id/kri2024',res:'Finalist · Top 6 nationally · Solo, July 2024',
-  img:[['kri1','Team IPB at the Indonesian Robot Contest'],['kri2','Pool testing the robot'],['kri3','Preparing the underwater robot']],
-  pts:['Managed the team’s workflow and timeline, from robot development and pool testing to competition day.','Handled registration, permits, and travel logistics to Universitas Muhammadiyah Surakarta.','Part of the Indonesian Robot Contest (KRI) 2024, organized by the national talent development agency (BPTI).']}
-];
-$('comps').innerHTML=comps.map(card).join('');
+function carousel(items,cls=''){
+ return `<div class="car ${cls}"><div class="track">${items}</div><button class="arr l" aria-label="Previous">‹</button><button class="arr r2" aria-label="Next">›</button><div class="dots"></div></div>`;
+}
+const shot=i=>`<button data-src="img/${i[0]}.jpg" data-cap="${L(i[1])}"><img src="img/${i[0]}.jpg" alt="${L(i[1])}" loading="lazy"></button>`;
+const card=j=>`<div class="card"><div class="top"><div>${j.d?`<div class="when">${L(j.d)}</div>`:''}<h3>${L(j.t)}</h3><div class="org2">${L(j.o)}</div></div><span class="pill ${j.pc||''}">${L(j.tag)}</span></div>
+${j.res?`<div><span class="pill r">${L(j.res)}</span></div>`:''}${carousel(j.img.map(shot).join(''))}${j.chips?`<div class="chips">${j.chips.map(c=>`<span>${L(c)}</span>`).join('')}</div>`:''}<ul>${j.pts.map(p=>`<li>${L(p)}</li>`).join('')}</ul>${j.url?`<a href="${j.url}" style="font-size:14px;font-weight:600">${j.url.replace(/^https?:\/\/(www\.)?/,'').replace(/\/$/,'')} →</a>`:''}</div>`;
 
-$('konsurv').innerHTML=card({c:'var(--mauve)',title:'Project Leader, KONSURV 2024',tag:'HIMITEKA IPB · Academic & Professional Division',when:'Feb – Dec 2024',role:'Marine and coastal conservation program · Mundu Pesisir Village, Cirebon',
-  img:[['konsurv1','Presenting the conservation results at the ISOI Annual Scientific Meeting 2024'],['konsurv2','Planting mangroves in Mundu Pesisir'],['konsurv3','KONSURV 2024 activities']],
-  facts:[['49','committee members'],['2,500','mangrove seedlings'],['10','high schools involved'],['2×','post-planting monitoring']],
-  pts:['Led the planning and implementation of a program combining environmental campaigns, competitions, community engagement, mangrove rehabilitation, and coastal clean-up.','Led a 49-person committee across the events, public relations, media branding, and sponsorship divisions.','Partnered with Mustela Indonesia to plant 2,500 mangrove seedlings with local government representatives, lecturers, residents, and students from 10 high schools.','Organized a workshop on turning mangrove products into local food, a week-long awareness campaign, and essay, poster, and video competitions.','Coordinated post-planting monitoring up to six months after planting, then wrote a journal paper on the results and presented it at ISOI.']});
+function initCars(root){
+ root.querySelectorAll('.car').forEach(c=>{
+  const tr=c.querySelector('.track'),l=c.querySelector('.arr.l'),r=c.querySelector('.arr.r2'),dots=c.querySelector('.dots');
+  const n=tr.children.length;
+  const per=()=>{const w=tr.children[0]?tr.children[0].getBoundingClientRect().width:1;return Math.max(1,Math.round(tr.clientWidth/w))};
+  const pages=()=>Math.max(1,n-per()+1);
+  const upd=()=>{const w=tr.children[0].getBoundingClientRect().width+8;const i=Math.round(tr.scrollLeft/w);
+   l.disabled=tr.scrollLeft<4;r.disabled=tr.scrollLeft+tr.clientWidth>=tr.scrollWidth-4;
+   const p=pages();if(dots.children.length!==p)dots.innerHTML=p>1?Array.from({length:p},()=>'<i></i>').join(''):'';
+   [...dots.children].forEach((d,k)=>d.classList.toggle('on',k===Math.min(i,p-1)))};
+  const go=dir=>{const w=tr.children[0].getBoundingClientRect().width+8;tr.scrollBy({left:dir*w,behavior:'smooth'})};
+  l.onclick=()=>go(-1);r.onclick=()=>go(1);
+  tr.addEventListener('scroll',()=>requestAnimationFrame(upd),{passive:true});
+  new ResizeObserver(upd).observe(tr);upd();
+ });
+}
 
-const orgs=[
- ['var(--teal)','MITR FPIK IPB','External Relations Division','Jul 2024 – Jul 2025','Sought collaboration partners in robotics and marine instrumentation.'],
- ['var(--purple)','PJK C-DAY 2024','Group Mentor','Jul – Aug 2024','Mentored new students during faculty orientation.'],
- ['var(--mauve)','Panti Goceng','Treasurer, Public Relations','Oct 2022 – Feb 2023','Managed the division’s finances and built relationships with orphanages in Bogor.'],
- ['var(--navy)','BEM KM IPB, Gagas Masa Cabinet','Social & Political Affairs Division','Oct – Dec 2022','Advocated for agricultural legislation on National Farmers’ Day.'],
- ['var(--teal)','Passion × FESMA IPB','Events Division','Oct – Dec 2022','Planned and coordinated events to keep them on schedule.'],
- ['var(--purple)','Jakarta Community','Public Relations Division','Aug 2022 – Aug 2023','Built relationships with communities outside Jakarta, alumni, and new students.']
-];
-$('orgs').innerHTML=orgs.map(o=>`<div class="org" style="--c:${o[0]}"><h4>${o[1]}</h4><div class="t">${o[2]} · ${o[3]}</div><p>${o[4]}</p></div>`).join('');
+function tabs(id,labels,key,onpick,cls='htab'){
+ const el=$(id);el.innerHTML=labels.map((t,i)=>`<button class="${cls}" role="tab" aria-selected="${i===st[key]}" data-i="${i}">${t}</button>`).join('');
+ el.onclick=e=>{const b=e.target.closest('[role=tab]');if(!b)return;st[key]=+b.dataset.i;[...el.children].forEach(x=>x.setAttribute('aria-selected',x===b));onpick()};
+ el.onkeydown=e=>{if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft'&&e.key!=='ArrowDown'&&e.key!=='ArrowUp')return;e.preventDefault();const n=labels.length;st[key]=(st[key]+(e.key==='ArrowRight'||e.key==='ArrowDown'?1:n-1))%n;[...el.children].forEach((x,i)=>x.setAttribute('aria-selected',i===st[key]));el.children[st[key]].focus();onpick()};
+}
+function show(pane,html){const p=$(pane);p.innerHTML=`<div class="pane">${html}</div>`;initCars(p)}
 
-const certs=[['c-ppkd','AutoCAD Training, PPKD Jakarta Pusat','var(--navy)'],['c-isoi','Presenter, ISOI Annual Scientific Meeting 2024','var(--teal)'],['c-kri','Finalist, Indonesian Robot Contest 2024','var(--purple)'],['c-sauvc','Singapore AUV Challenge 2024','var(--aqua)'],['c-poster','Favorite Poster Award','var(--mauve)'],['c-olimpiade','National Geography Olympiad','var(--pink)'],['c-siswi','Outstanding Student Award','var(--teal)'],['c-7habits','7 Habits','var(--purple)'],['c-dugen','Speaker, Duta Genre','var(--mauve)']];
-$('certs').innerHTML=certs.map(c=>`<button class="cert" style="--c:${c[2]}" data-src="img/${c[0]}.jpg" data-cap="${c[1]}"><img src="img/${c[0]}.jpg" alt="${c[1]} certificate" loading="lazy"><span>${c[1]}</span></button>`).join('');
+const jobPane=()=>show('jpane',card(JOBS[st.job]));
+const resPane=()=>show('rpane',st.res===0?card(THESIS):`<div class="ta">${TA.map(t=>`<div><span>${t[0]}</span><b>${L(t[1])}</b><p>${L(t[2])}</p></div>`).join('')}</div>`);
+const proPane=()=>show('ppane',st.pro===0?`<div class="app"><button data-src="img/app-habit.jpg" data-cap="${L(APP.t)}"><img src="img/app-habit.jpg" alt="${L(APP.t)}" loading="lazy"></button><div><span class="pill n">${L(UI.appTag)}</span><h3 style="font-size:22px;margin:10px 0 4px">${L(APP.t)}</h3><div style="color:var(--soft);font-weight:600;font-size:15px;margin-bottom:12px">${L(APP.o)}</div><div class="card" style="border:0;padding:0;box-shadow:none;background:none"><ul>${APP.pts.map(p=>`<li>${L(p)}</li>`).join('')}</ul></div></div></div>`
+ :carousel(MAPS.map(m=>`<button data-src="img/peta/${m[0]}.jpg" data-cap="${L(m[1])} — ${L(m[2])}"><img src="img/peta/${m[0]}.jpg" alt="${L(m[1])}" loading="lazy"><b>${L(m[1])}</b><span>${L(m[2])}</span></button>`).join(''),'mapcar'));
+const comPane=()=>show('cpane',card(COMPS[st.com]));
+const skPane=()=>{document.querySelectorAll('#tools li').forEach(li=>li.classList.toggle('off',st.sk>=0&&+li.dataset.g!==st.sk))};
 
+function render(){
+ document.documentElement.lang=lang;
+ $('b-en').setAttribute('aria-pressed',lang==='en');$('b-id').setAttribute('aria-pressed',lang==='id');
+ document.querySelectorAll('[data-t]').forEach(e=>{e.innerHTML=L(T[e.dataset.t])});
+ $('cvlink').href=lang==='en'?'files/CV-Vania-Zafira-EN.pdf':'files/CV-Vania-Zafira-ID.pdf';
+ $('links').innerHTML=NAV.map(n=>`<a href="#${n[0]}">${L(n[1])}</a>`).join('');
+ $('kpi').innerHTML=KPI.map(k=>`<div><b data-n="${k[0]}">${k[0]}</b><span>${L(k[1])}</span></div>`).join('');
+ $('soft').innerHTML=SOFT.map(s=>`<span>${L(s)}</span>`).join('');
+ tabs('jtabs',JOBS.map(j=>`<small>${L(j.d)}</small><b>${L(j.t)}</b>`),'job',jobPane,'tab');jobPane();
+ tabs('rtabs',[L(UI.thesis),L(UI.teach)],'res',resPane);resPane();
+ tabs('ptabs',[L(UI.app),L(UI.maps)],'pro',proPane);proPane();
+ tabs('ctabs',COMPS.map(c=>L(c.t).replace(/ \(.*?\)/,'')),'com',comPane);comPane();
+ $('konsurv').innerHTML=card(KONSURV);initCars($('konsurv'));
+ $('orgH').textContent=L(UI.orgs);
+ $('orgs').innerHTML=ORGS.map(o=>`<details><summary><div><b>${o[0]}</b><span>${L(o[1])}</span></div><i>›</i></summary><p>${L(o[2])}</p></details>`).join('');
+ const sl=[L(UI.all)].concat(SK.map(g=>L(g[0])));
+ $('sflt').innerHTML=sl.map((t,i)=>`<button class="htab" role="tab" aria-selected="${i-1===st.sk}" data-i="${i-1}">${t}</button>`).join('');
+ $('sflt').onclick=e=>{const b=e.target.closest('[role=tab]');if(!b)return;st.sk=+b.dataset.i;[...$('sflt').children].forEach(x=>x.setAttribute('aria-selected',x===b));skPane()};
+ $('tools').innerHTML=SK.flatMap((g,gi)=>g[1].map(t=>`<li data-g="${gi}">${t[1]?`<img src="img/logo/${t[1]}" alt="" loading="lazy">`:`<i>${t[0].slice(0,3).toUpperCase()}</i>`}${t[0]}</li>`)).join('');skPane();
+ $('certs').innerHTML=`<div class="track">${CERTS.map(c=>`<button data-src="img/${c[0]}.jpg" data-cap="${L(c[1])}"><img src="img/${c[0]}.jpg" alt="${L(c[1])}" loading="lazy"><span>${L(c[1])}</span></button>`).join('')}</div><button class="arr l" aria-label="Previous">‹</button><button class="arr r2" aria-label="Next">›</button><div class="dots"></div>`;
+ initCars(document.getElementById('certificates'));
+ spy();
+}
+function setLang(l){lang=l;try{localStorage.setItem('vz-lang',l)}catch(e){}render()}
+$('b-en').addEventListener('click',()=>setLang('en'));
+$('b-id').addEventListener('click',()=>setLang('id'));
+render();
+
+/* lightbox with arrows */
 const lb=$('lb');
-const close=()=>lb.classList.remove('on');
-document.addEventListener('click',e=>{const b=e.target.closest('[data-src]');if(!b)return;$('lbi').src=b.dataset.src;$('lbi').alt=b.dataset.cap;$('lbt').textContent=b.dataset.cap;lb.classList.add('on');$('lbx').focus()});
-$('lbx').addEventListener('click',close);
-lb.addEventListener('click',e=>{if(e.target===lb)close()});
-document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+function openLb(btn){const scope=btn.closest('.track,.app')||document;gallery=[...scope.querySelectorAll('[data-src]')];gi=gallery.indexOf(btn);showLb();lb.classList.add('on');$('lbx').focus()}
+function showLb(){const b=gallery[gi];$('lbi').src=b.dataset.src;$('lbi').alt=b.dataset.cap;$('lbt').textContent=b.dataset.cap;$('lbp').disabled=gallery.length<2;$('lbn').disabled=gallery.length<2}
+const step=d=>{if(gallery.length<2)return;gi=(gi+d+gallery.length)%gallery.length;showLb()};
+const closeLb=()=>lb.classList.remove('on');
+document.addEventListener('click',e=>{const b=e.target.closest('[data-src]');if(b&&!lb.contains(b))openLb(b)});
+$('lbx').onclick=closeLb;$('lbp').onclick=()=>step(-1);$('lbn').onclick=()=>step(1);
+lb.addEventListener('click',e=>{if(e.target===lb)closeLb()});
+document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')closeLb();if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+
+/* reveal on scroll */
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+/* scroll spy, progress bar, back to top */
+secs=NAV.map(n=>document.getElementById(n[0]));spy();
+function spy(){
+ const y=scrollY+120;let cur=null;secs.forEach(s=>{if(s&&s.offsetTop<=y)cur=s.id});
+ document.querySelectorAll('#links a').forEach(a=>{const on=a.getAttribute('href')==='#'+cur;if(on&&!a.classList.contains('on'))a.scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'});a.classList.toggle('on',on)});
+ const h=document.documentElement.scrollHeight-innerHeight;$('prog').style.width=(h>0?scrollY/h*100:0)+'%';
+ $('totop').classList.toggle('show',scrollY>700);
+}
+let tick=false;addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(()=>{spy();tick=false})}},{passive:true});
+$('totop').onclick=()=>scrollTo({top:0,behavior:'smooth'});
+
+/* count-up numbers */
+const kio=new IntersectionObserver(es=>es.forEach(x=>{if(!x.isIntersecting)return;kio.disconnect();
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ document.querySelectorAll('#kpi b').forEach(b=>{const raw=b.dataset.n,dec=raw.includes('.')?2:0,target=parseFloat(raw.replace(/,/g,''));const t0=performance.now();
+  const f=t=>{const k=Math.min(1,(t-t0)/1400),e=1-Math.pow(1-k,3),v=target*e;b.textContent=dec?v.toFixed(dec):Math.round(v).toLocaleString('en-US');if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)})}),{threshold:.4});
+kio.observe($('kpi'));
 }
 </script>
 </body>
